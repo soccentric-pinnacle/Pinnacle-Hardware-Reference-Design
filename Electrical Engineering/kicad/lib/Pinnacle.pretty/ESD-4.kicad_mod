@@ -1,0 +1,112 @@
+(footprint "ESD-4"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "ef11730d-44ba-4da9-bd6f-b85f52f584cd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "ESD-4"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ad1b6830-e8e4-4665-9099-25b1028ec637")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b2adc50b-997f-4c64-8475-e532ce965658")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3fea60b9-d443-43e1-a24a-8067f154a37f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.6 -0.85)
+		(end 1.6 0.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0dffc95f-2d3a-4e49-b80a-743693936e4b")
+	)
+	(fp_rect
+		(start -1.25 -0.5)
+		(end 1.25 0.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "bafb1e25-adc2-4c5b-8c59-672a67ae76d5")
+	)
+	(pad "1" smd rect
+		(at -0.3 -0.35)
+		(size 0.24 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "4821ce47-8f11-4f28-8bae-1902977b836e")
+	)
+	(pad "2" smd rect
+		(at 0.3 -0.35)
+		(size 0.24 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c9877de3-ada2-43dd-831f-1c23254654bf")
+	)
+	(pad "3" smd rect
+		(at -0.3 0.35)
+		(size 0.24 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "385c6f57-886d-4746-9419-b62f119c3149")
+	)
+	(pad "4" smd rect
+		(at 0.3 0.35)
+		(size 0.24 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "b5d907e0-4195-4127-bdbe-1d5eecb56ce1")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Pinnacle.3dshapes/ESD-4.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

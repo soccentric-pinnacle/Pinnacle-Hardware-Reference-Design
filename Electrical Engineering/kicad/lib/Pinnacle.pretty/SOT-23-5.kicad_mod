@@ -1,0 +1,119 @@
+(footprint "SOT-23-5"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "d09b6b42-09da-4953-ad5d-b1d6698bab8c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "SOT-23-5"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f25c8933-f7d9-4f20-890b-5b637dd004a3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d62495ed-df7e-45ef-9655-fad26c780929")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d2a166b2-9674-4ecc-b745-af4de6b45fde")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.85 -1.15)
+		(end 1.85 1.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "40230666-f5eb-47c6-8667-b3307209e66c")
+	)
+	(fp_rect
+		(start -1.5 -0.8)
+		(end 1.5 0.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6123db47-e653-4a71-ad6c-901345f58687")
+	)
+	(pad "1" smd rect
+		(at -0.9 -0.65)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "e1ce8cbc-b12d-4722-9491-f527ff3b7114")
+	)
+	(pad "2" smd rect
+		(at 0 -0.65)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "f4b860a7-61bb-4eeb-b158-3a973eb14828")
+	)
+	(pad "3" smd rect
+		(at 0.9 -0.65)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c325e937-e9bf-4cc3-8d3d-d0f424f33620")
+	)
+	(pad "4" smd rect
+		(at -0.475 0.65)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "b8dae3ed-a057-438b-94f3-f9fec9bb6219")
+	)
+	(pad "5" smd rect
+		(at 0.475 0.65)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "a4619a79-0619-431f-8059-e72f758c6274")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Pinnacle.3dshapes/SOT-23-5.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

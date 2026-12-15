@@ -1,0 +1,100 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T21:14:31",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001",
+            "violations": []
+        },
+        {
+            "path": "/8.1  Power_In/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/e65cf77d-89c2-580e-be57-b7557219b6a6",
+            "violations": []
+        },
+        {
+            "path": "/8.2  PMIC/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/5721fcd3-8f1e-5342-9d52-2148df07972e",
+            "violations": []
+        },
+        {
+            "path": "/8.3  SoC_Power_Boot_Debug/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/d48bf168-5d55-5a00-b7e4-6cbf0c8c01ad",
+            "violations": []
+        },
+        {
+            "path": "/8.4  LPDDR4X/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/9b76d6aa-253c-532f-8306-e4a6b7fbf827",
+            "violations": []
+        },
+        {
+            "path": "/8.5  Storage/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/301c5ab9-868b-5b0b-9b74-64420b4a6313",
+            "violations": []
+        },
+        {
+            "path": "/8.6  Ethernet/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/501abec8-68b6-5f08-9902-aa5b34f89c3a",
+            "violations": []
+        },
+        {
+            "path": "/8.7  USB_Service/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/e70d6669-f8c5-5295-a699-02b17859af6e",
+            "violations": []
+        },
+        {
+            "path": "/8.8  Display_Camera_Audio/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/674f63dc-9ebe-5ca3-bceb-559c2c572605",
+            "violations": []
+        },
+        {
+            "path": "/8.9  EV_Control/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/1e66e3e0-8ee9-5cff-ac8f-b5dca99c03c0",
+            "violations": []
+        },
+        {
+            "path": "/8.10  Field_IO/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/454d6f94-4b37-54e3-8770-8310b52e2fd1",
+            "violations": []
+        },
+        {
+            "path": "/8.11  Mains_Meter/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/90370439-be07-5121-b881-80d38d226826",
+            "violations": []
+        },
+        {
+            "path": "/8.12  Relays/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/5ba248a8-31e3-5292-a168-f3c7e58ae6c8",
+            "violations": []
+        },
+        {
+            "path": "/8.13  Comms_Wireless/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/0a977bc7-031e-52dd-a057-f4696d36dc98",
+            "violations": []
+        }
+    ],
+    "source": "Pinnacle.kicad_sch"
+}

@@ -1,0 +1,132 @@
+(footprint "CONN_TERM6"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "b97bd427-9479-40d0-b87f-543153fb406f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "CONN_TERM6"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ce59787a-8ced-46ce-bb10-60fa070e1347")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c09746c-2374-4c4d-841f-11ad24ccc7e6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6b1e44cb-e061-4235-9db6-122e3dc4b610")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -11.55 -5.25)
+		(end 11.55 5.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a5f2f7e2-d71a-4818-a1aa-2df37ceec5ae")
+	)
+	(fp_rect
+		(start -11.3 -5)
+		(end 11.3 5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c2415a54-d6de-444f-bbcc-8a36973c41af")
+	)
+	(pad "1" thru_hole circle
+		(at -8.75 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a5bafc1f-ea4d-4a9d-b195-7e83996fc02c")
+	)
+	(pad "2" thru_hole circle
+		(at -5.25 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c14b8e7a-6cf5-4968-9da8-b6ff8eaf5be5")
+	)
+	(pad "3" thru_hole circle
+		(at -1.75 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "588b7fa1-6b6a-4b3b-a415-486e8305f392")
+	)
+	(pad "4" thru_hole circle
+		(at 1.75 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d19dc751-6986-44f0-ba07-aa4c65738596")
+	)
+	(pad "5" thru_hole circle
+		(at 5.25 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9836721c-716c-403d-a072-8640a834c900")
+	)
+	(pad "6" thru_hole circle
+		(at 8.75 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "db3f0fb8-e58c-4385-8066-ddb426171fa2")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_TERM6.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

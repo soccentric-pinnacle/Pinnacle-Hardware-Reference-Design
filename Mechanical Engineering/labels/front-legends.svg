@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120mm" height="20mm" viewBox="0 0 120 20">
+<text x="8" y="14" font-family="Arial" font-size="3.2">PWR  SYS  CHARGE  LTE  imp/kWh</text>
+<text x="8" y="20" font-family="Arial" font-size="3.2">ETH1 TSN   ETH2   USB   SERVICE</text>
+<text x="8" y="26" font-family="Arial" font-size="3.2">DISPLAY   TOUCH   NFC   REC   RST   ANT1 ANT2 ANT3</text>
+</svg>

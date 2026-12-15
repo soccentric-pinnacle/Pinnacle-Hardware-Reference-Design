@@ -1,0 +1,2080 @@
+product: Pinnacle
+revision: rev-A
+generated: '2026-12-08'
+connectors:
+  J_PWR:
+    ref: J1
+    description: 9-36 V DC auxiliary supply (24 V AC not supported)
+    mpn: Phoenix MSTB 2,5/4-G-5,08
+    footprint: Pinnacle:CONN_TERM4_RAISED
+    pins:
+    - pin: '1'
+      net: VIN
+      mpn: Phoenix MSTB 2,5/4-G-5,08
+      footprint: Pinnacle:CONN_TERM4_RAISED
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: VIN
+      mpn: Phoenix MSTB 2,5/4-G-5,08
+      footprint: Pinnacle:CONN_TERM4_RAISED
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: Phoenix MSTB 2,5/4-G-5,08
+      footprint: Pinnacle:CONN_TERM4_RAISED
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND_PE
+      mpn: Phoenix MSTB 2,5/4-G-5,08
+      footprint: Pinnacle:CONN_TERM4_RAISED
+      variant: ALL
+      dnp: false
+  J_SPK:
+    ref: J2
+    description: Speaker 4-8 ohm 2 W max
+    mpn: Phoenix MC 3,5/2-G-3,5
+    footprint: Pinnacle:CONN_TERM2_35
+    pins:
+    - pin: '1'
+      net: SPK_P
+      mpn: Phoenix MC 3,5/2-G-3,5
+      footprint: Pinnacle:CONN_TERM2_35
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SPK_N
+      mpn: Phoenix MC 3,5/2-G-3,5
+      footprint: Pinnacle:CONN_TERM2_35
+      variant: ALL
+      dnp: false
+  J_CP:
+    ref: J17
+    description: J_CP
+    mpn: Phoenix MC 1,5-G-3,5
+    footprint: Pinnacle:CONN_TERM4
+    pins:
+    - pin: '1'
+      net: CP_OUT
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND_PE
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: PP
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND_PE
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+  J_LOCK:
+    ref: J18
+    description: J_LOCK
+    mpn: Phoenix MC 1,5-G-3,5
+    footprint: Pinnacle:CONN_TERM4
+    pins:
+    - pin: '1'
+      net: LOCK_A
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: LOCK_B
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: LOCK_FB
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+  J_TEMP:
+    ref: J19
+    description: J_TEMP
+    mpn: Phoenix MC 1,5-G-3,5
+    footprint: Pinnacle:CONN_TERM4
+    pins:
+    - pin: '1'
+      net: PT1_A
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: PT1_B
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: PT2_A
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: PT2_B
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+  J_RCD:
+    ref: J20
+    description: J_RCD
+    mpn: Phoenix MC 1,5-G-3,5
+    footprint: Pinnacle:CONN_TERM5
+    pins:
+    - pin: '1'
+      net: RCD_24V
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM5
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM5
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: RCD_TEST
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM5
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: RCD_FAULT
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM5
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: RCD_PWM
+      mpn: Phoenix MC 1,5-G-3,5
+      footprint: Pinnacle:CONN_TERM5
+      variant: ALL
+      dnp: false
+  J_FB:
+    ref: J21
+    description: Contactor feedback 24 V
+    mpn: Phoenix MC 1,5/4-G-3,5
+    footprint: Pinnacle:CONN_TERM4
+    pins:
+    - pin: '1'
+      net: FB1
+      mpn: Phoenix MC 1,5/4-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: FB2
+      mpn: Phoenix MC 1,5/4-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: +24V_FIELD
+      mpn: Phoenix MC 1,5/4-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: FB_0V
+      mpn: Phoenix MC 1,5/4-G-3,5
+      footprint: Pinnacle:CONN_TERM4
+      variant: ALL
+      dnp: false
+  J_DIO:
+    ref: J22
+    description: DI 1-4 / DO 1-2 / 24 V out
+    mpn: Phoenix MC 1,5/9-G-3,5
+    footprint: Pinnacle:CONN_TERM9
+    pins:
+    - pin: '1'
+      net: DI1
+      mpn: Phoenix MC 1,5/9-G-3,5
+      footprint: Pinnacle:CONN_TERM9
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: DI2
+      mpn: Phoenix MC 1,5/9-G-3,5
+      footprint: Pinnacle:CONN_TERM9
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: DI3
+      mpn: Phoenix MC 1,5/9-G-3,5
+      footprint: Pinnacle:CONN_TERM9
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: DI4
+      mpn: Phoenix MC 1,5/9-G-3,5
+      footprint: Pinnacle:CONN_TERM9
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: DI_COM
+      mpn: Phoenix MC 1,5/9-G-3,5
+      footprint: Pinnacle:CONN_TERM9
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: DO1
+      mpn: Phoenix MC 1,5/9-G-3,5
+      footprint: Pinnacle:CONN_TERM9
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: DO2
+      mpn: Phoenix MC 1,5/9-G-3,5
+      footprint: Pinnacle:CONN_TERM9
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: 24V_OUT
+      mpn: Phoenix MC 1,5/9-G-3,5
+      footprint: Pinnacle:CONN_TERM9
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: 0V_FIELD
+      mpn: Phoenix MC 1,5/9-G-3,5
+      footprint: Pinnacle:CONN_TERM9
+      variant: ALL
+      dnp: false
+  J_MAINS:
+    ref: J23
+    description: Meter voltage L1 L2 L3 N
+    mpn: GMSTBA 2,5/4-G-7,62
+    footprint: Pinnacle:CONN_TERM4_762
+    pins:
+    - pin: '1'
+      net: MAINS_L1_IN
+      mpn: GMSTBA 2,5/4-G-7,62
+      footprint: Pinnacle:CONN_TERM4_762
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: MAINS_L2_IN
+      mpn: GMSTBA 2,5/4-G-7,62
+      footprint: Pinnacle:CONN_TERM4_762
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: MAINS_L3_IN
+      mpn: GMSTBA 2,5/4-G-7,62
+      footprint: Pinnacle:CONN_TERM4_762
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: MAINS_N
+      mpn: GMSTBA 2,5/4-G-7,62
+      footprint: Pinnacle:CONN_TERM4_762
+      variant: ALL
+      dnp: false
+  J_CT:
+    ref: J24
+    description: CT inputs (mains potential)
+    mpn: MSTBA 2,5/8-G-5,08
+    footprint: Pinnacle:CONN_TERM8
+    pins:
+    - pin: '1'
+      net: MAINS_CT1P
+      mpn: MSTBA 2,5/8-G-5,08
+      footprint: Pinnacle:CONN_TERM8
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: MAINS_CT1N
+      mpn: MSTBA 2,5/8-G-5,08
+      footprint: Pinnacle:CONN_TERM8
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: MAINS_CT2P
+      mpn: MSTBA 2,5/8-G-5,08
+      footprint: Pinnacle:CONN_TERM8
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: MAINS_CT2N
+      mpn: MSTBA 2,5/8-G-5,08
+      footprint: Pinnacle:CONN_TERM8
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: MAINS_CT3P
+      mpn: MSTBA 2,5/8-G-5,08
+      footprint: Pinnacle:CONN_TERM8
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: MAINS_CT3N
+      mpn: MSTBA 2,5/8-G-5,08
+      footprint: Pinnacle:CONN_TERM8
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: MAINS_CTNP
+      mpn: MSTBA 2,5/8-G-5,08
+      footprint: Pinnacle:CONN_TERM8
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: MAINS_CTNN
+      mpn: MSTBA 2,5/8-G-5,08
+      footprint: Pinnacle:CONN_TERM8
+      variant: ALL
+      dnp: false
+  J_K1:
+    ref: J25
+    description: Contactor 1 coil 230 V AC 5 A
+    mpn: MSTB 2,5/2-G-5,08
+    footprint: Pinnacle:CONN_TERM2_RAISED
+    pins:
+    - pin: '1'
+      net: MAINS_K1_NO
+      mpn: MSTB 2,5/2-G-5,08
+      footprint: Pinnacle:CONN_TERM2_RAISED
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: MAINS_K1_COM
+      mpn: MSTB 2,5/2-G-5,08
+      footprint: Pinnacle:CONN_TERM2_RAISED
+      variant: ALL
+      dnp: false
+  J_K2:
+    ref: J26
+    description: Contactor 2 coil 230 V AC 5 A
+    mpn: MSTB 2,5/2-G-5,08
+    footprint: Pinnacle:CONN_TERM2_RAISED
+    pins:
+    - pin: '1'
+      net: MAINS_K2_NO
+      mpn: MSTB 2,5/2-G-5,08
+      footprint: Pinnacle:CONN_TERM2_RAISED
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: MAINS_K2_COM
+      mpn: MSTB 2,5/2-G-5,08
+      footprint: Pinnacle:CONN_TERM2_RAISED
+      variant: ALL
+      dnp: false
+  J_CAN:
+    ref: J27
+    description: CAN-FD 1-2 isolated
+    mpn: Phoenix MC 1,5/6-G-3,5
+    footprint: Pinnacle:CONN_TERM6
+    pins:
+    - pin: '1'
+      net: CAN1_H
+      mpn: Phoenix MC 1,5/6-G-3,5
+      footprint: Pinnacle:CONN_TERM6
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CAN1_L
+      mpn: Phoenix MC 1,5/6-G-3,5
+      footprint: Pinnacle:CONN_TERM6
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND_ISO1
+      mpn: Phoenix MC 1,5/6-G-3,5
+      footprint: Pinnacle:CONN_TERM6
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: CAN2_H
+      mpn: Phoenix MC 1,5/6-G-3,5
+      footprint: Pinnacle:CONN_TERM6
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: CAN2_L
+      mpn: Phoenix MC 1,5/6-G-3,5
+      footprint: Pinnacle:CONN_TERM6
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND_ISO2
+      mpn: Phoenix MC 1,5/6-G-3,5
+      footprint: Pinnacle:CONN_TERM6
+      variant: ALL
+      dnp: false
+  J_485:
+    ref: J28
+    description: RS-485 1-2 isolated
+    mpn: Phoenix MC 1,5/6-G-3,5
+    footprint: Pinnacle:CONN_TERM6
+    pins:
+    - pin: '1'
+      net: RS485_1A
+      mpn: Phoenix MC 1,5/6-G-3,5
+      footprint: Pinnacle:CONN_TERM6
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: RS485_1B
+      mpn: Phoenix MC 1,5/6-G-3,5
+      footprint: Pinnacle:CONN_TERM6
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND_ISO3
+      mpn: Phoenix MC 1,5/6-G-3,5
+      footprint: Pinnacle:CONN_TERM6
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: RS485_2A
+      mpn: Phoenix MC 1,5/6-G-3,5
+      footprint: Pinnacle:CONN_TERM6
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: RS485_2B
+      mpn: Phoenix MC 1,5/6-G-3,5
+      footprint: Pinnacle:CONN_TERM6
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND_ISO4
+      mpn: Phoenix MC 1,5/6-G-3,5
+      footprint: Pinnacle:CONN_TERM6
+      variant: ALL
+      dnp: false
+  J_ETH1:
+    ref: J5
+    description: GbE RJ45 vertical magjack 1
+    mpn: 7499111221A
+    footprint: Pinnacle:CONN_RJ45_VERT
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: PHY1_MDI0P
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: PHY1_MDI0N
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: PHY1_MDI1P
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: PHY1_MDI1N
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: PHY1_MDI2P
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: PHY1_MDI2N
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: PHY1_MDI3P
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: PHY1_MDI3N
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: GND
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: ETH1_LINK_A
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: ETH1_ACT_A
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+  J_ETH2:
+    ref: J6
+    description: GbE RJ45 vertical magjack 2
+    mpn: 7499111221A
+    footprint: Pinnacle:CONN_RJ45_VERT
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: PHY2_MDI0P
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: PHY2_MDI0N
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: PHY2_MDI1P
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: PHY2_MDI1N
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: PHY2_MDI2P
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: PHY2_MDI2N
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: PHY2_MDI3P
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: PHY2_MDI3N
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: GND
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: ETH2_LINK_A
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: ETH2_ACT_A
+      mpn: 7499111221A
+      footprint: Pinnacle:CONN_RJ45_VERT
+      variant: ALL
+      dnp: false
+  J_USBA:
+    ref: J8
+    description: USB-A 2.0 host port
+    mpn: '614004190021'
+    footprint: Pinnacle:CONN_USBA_VERT
+    pins:
+    - pin: '1'
+      net: VBUS_USBA
+      mpn: '614004190021'
+      footprint: Pinnacle:CONN_USBA_VERT
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: USB_USBA_DM
+      mpn: '614004190021'
+      footprint: Pinnacle:CONN_USBA_VERT
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: USB_USBA_DP
+      mpn: '614004190021'
+      footprint: Pinnacle:CONN_USBA_VERT
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: '614004190021'
+      footprint: Pinnacle:CONN_USBA_VERT
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: '614004190021'
+      footprint: Pinnacle:CONN_USBA_VERT
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND
+      mpn: '614004190021'
+      footprint: Pinnacle:CONN_USBA_VERT
+      variant: ALL
+      dnp: false
+  J_SVC:
+    ref: J7
+    description: Service USB-C 2.0 UFP
+    mpn: '632723300011'
+    footprint: Pinnacle:CONN_USBC_VERT
+    pins:
+    - pin: '1'
+      net: VBUS_SVC
+      mpn: '632723300011'
+      footprint: Pinnacle:CONN_USBC_VERT
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: '632723300011'
+      footprint: Pinnacle:CONN_USBC_VERT
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: USB_SVC_DP
+      mpn: '632723300011'
+      footprint: Pinnacle:CONN_USBC_VERT
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: USB_SVC_DM
+      mpn: '632723300011'
+      footprint: Pinnacle:CONN_USBC_VERT
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: USB_CC1
+      mpn: '632723300011'
+      footprint: Pinnacle:CONN_USBC_VERT
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: USB_CC2
+      mpn: '632723300011'
+      footprint: Pinnacle:CONN_USBC_VERT
+      variant: ALL
+      dnp: false
+  J_LVDS:
+    ref: J12
+    description: LVDS 4-lane + USB touch + backlight harness
+    mpn: 20455-040E-12R
+    footprint: Pinnacle:CONN_IPEX40
+    pins:
+    - pin: '1'
+      net: LVDS_D0P
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: LVDS_D0N
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: LVDS_D1P
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: LVDS_D1N
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: LVDS_D2P
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: LVDS_D2N
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: LVDS_D3P
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: LVDS_D3N
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: LVDS_CLKP
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: LVDS_CLKN
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: USB_LVDS_DP
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: USB_LVDS_DM
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: +5V_TOUCH
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: I2C3_SCL
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '23'
+      net: I2C3_SDA
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '24'
+      net: BL_EN
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '25'
+      net: DISP_EN
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '26'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '27'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '28'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '29'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '30'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '31'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '32'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '33'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '34'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '35'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '36'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '37'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '38'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '39'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+    - pin: '40'
+      net: GND
+      mpn: 20455-040E-12R
+      footprint: Pinnacle:CONN_IPEX40
+      variant: ALL
+      dnp: false
+  J_TOUCH:
+    ref: J13
+    description: Touch/button board
+    mpn: BM05B-GHS-TBT
+    footprint: Pinnacle:CONN_GH5
+    pins:
+    - pin: '1'
+      net: +5V_TOUCH
+      mpn: BM05B-GHS-TBT
+      footprint: Pinnacle:CONN_GH5
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: USB_TOUCH_DP
+      mpn: BM05B-GHS-TBT
+      footprint: Pinnacle:CONN_GH5
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: USB_TOUCH_DM
+      mpn: BM05B-GHS-TBT
+      footprint: Pinnacle:CONN_GH5
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: BM05B-GHS-TBT
+      footprint: Pinnacle:CONN_GH5
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: BM05B-GHS-TBT
+      footprint: Pinnacle:CONN_GH5
+      variant: ALL
+      dnp: false
+  J_NFC:
+    ref: J16
+    description: NFC 50-ohm antenna port
+    mpn: 908-22100
+    footprint: Pinnacle:CONN_MMCX
+    pins:
+    - pin: '1'
+      net: NFC_RF
+      mpn: 908-22100
+      footprint: Pinnacle:CONN_MMCX
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: 908-22100
+      footprint: Pinnacle:CONN_MMCX
+      variant: FULL
+      dnp: false
+  J_DSI:
+    ref: J14
+    description: MIPI DSI 4-lane FPC for co-located panel
+    mpn: FH12-30S-0.5SH(55)
+    footprint: Pinnacle:CONN_FPC30
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: DSI_D0N
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: DSI_D0P
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: DSI_CLKP
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: DSI_CLKN
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: +3V3_PER
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '23'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '24'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '25'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '26'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '27'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '28'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '29'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+    - pin: '30'
+      net: GND
+      mpn: FH12-30S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC30
+      variant: ALL
+      dnp: false
+  J_CAM:
+    ref: J15
+    description: MIPI CSI-2 2-lane camera FPC (FULL)
+    mpn: FH12-22S-0.5SH(55)
+    footprint: Pinnacle:CONN_FPC22
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: CSI_D0N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: CSI_D0P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: CSI_D1N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: CSI_D1P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '8'
+      net: CSI_CLKN
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '9'
+      net: CSI_CLKP
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '11'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '12'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '14'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '15'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '17'
+      net: CAM_EN
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '18'
+      net: CAM_GPIO1
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '20'
+      net: I2C3_SCL
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '21'
+      net: I2C3_SDA
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+    - pin: '22'
+      net: +3V3_PER
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Pinnacle:CONN_FPC22
+      variant: FULL
+      dnp: false
+  J_EXP:
+    ref: J9
+    description: Expansion header
+    mpn: FTSH-110-01-L-DV-K
+    footprint: Pinnacle:CONN_EXP20
+    pins:
+    - pin: '1'
+      net: EXP_3V3
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: EXP_5V
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: EXP_SPI_SCLK
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: EXP_SPI_MOSI
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: EXP_SPI_MISO
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: EXP_SPI_CS
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: I2C3_SCL
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: I2C3_SDA
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: I3C1_SCL
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: I3C1_SDA
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: FLEXIO0
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: FLEXIO1
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: FLEXIO2
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: FLEXIO3
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: EXP_GPIO0
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: EXP_GPIO1
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Pinnacle:CONN_EXP20
+      variant: ALL
+      dnp: false
+  J_JTAG:
+    ref: J10
+    description: 10-pin Cortex JTAG/SWD header
+    mpn: FTSH-105-01-L-DV-K
+    footprint: Pinnacle:CONN_CTI10
+    pins:
+    - pin: '1'
+      net: +3V3_SOC
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Pinnacle:CONN_CTI10
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: JTAG_TMS
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Pinnacle:CONN_CTI10
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Pinnacle:CONN_CTI10
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: JTAG_TCK
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Pinnacle:CONN_CTI10
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Pinnacle:CONN_CTI10
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: JTAG_TDO
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Pinnacle:CONN_CTI10
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Pinnacle:CONN_CTI10
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: JTAG_TDI
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Pinnacle:CONN_CTI10
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Pinnacle:CONN_CTI10
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: JTAG_RESET
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Pinnacle:CONN_CTI10
+      variant: ALL
+      dnp: false
+  J_TC:
+    ref: J11
+    description: Tag-Connect TC2050 debug pads
+    mpn: TC2050-IDC-NL
+    footprint: Pinnacle:CONN_TC2050
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: TC2050-IDC-NL
+      footprint: Pinnacle:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: JTAG_TMS
+      mpn: TC2050-IDC-NL
+      footprint: Pinnacle:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: TC2050-IDC-NL
+      footprint: Pinnacle:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: JTAG_TCK
+      mpn: TC2050-IDC-NL
+      footprint: Pinnacle:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: TC2050-IDC-NL
+      footprint: Pinnacle:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: JTAG_TDO
+      mpn: TC2050-IDC-NL
+      footprint: Pinnacle:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: TC2050-IDC-NL
+      footprint: Pinnacle:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: JTAG_TDI
+      mpn: TC2050-IDC-NL
+      footprint: Pinnacle:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND
+      mpn: TC2050-IDC-NL
+      footprint: Pinnacle:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: JTAG_RESET
+      mpn: TC2050-IDC-NL
+      footprint: Pinnacle:CONN_TC2050
+      variant: ALL
+      dnp: false
+  J_SD:
+    ref: J3
+    description: microSD card socket
+    mpn: 104031-0811
+    footprint: Pinnacle:CONN_MICROSD
+    pins:
+    - pin: '1'
+      net: SD2_D0
+      mpn: 104031-0811
+      footprint: Pinnacle:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SD2_D1
+      mpn: 104031-0811
+      footprint: Pinnacle:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SD2_D2
+      mpn: 104031-0811
+      footprint: Pinnacle:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: SD2_D3
+      mpn: 104031-0811
+      footprint: Pinnacle:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: SD2_CLK
+      mpn: 104031-0811
+      footprint: Pinnacle:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: SD2_CMD
+      mpn: 104031-0811
+      footprint: Pinnacle:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: 104031-0811
+      footprint: Pinnacle:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: SD_VDD
+      mpn: 104031-0811
+      footprint: Pinnacle:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: SD2_CD_B
+      mpn: 104031-0811
+      footprint: Pinnacle:CONN_MICROSD
+      variant: ALL
+      dnp: false
+  J_SIM:
+    ref: J4
+    description: nano-SIM socket (FULL)
+    mpn: 104224-0820
+    footprint: Pinnacle:CONN_NANOSIM
+    pins:
+    - pin: '1'
+      net: SIM_VDD_J
+      mpn: 104224-0820
+      footprint: Pinnacle:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: SIM_RST_J
+      mpn: 104224-0820
+      footprint: Pinnacle:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: SIM_CLK_J
+      mpn: 104224-0820
+      footprint: Pinnacle:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: 104224-0820
+      footprint: Pinnacle:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: 104224-0820
+      footprint: Pinnacle:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: SIM_DATA_J
+      mpn: 104224-0820
+      footprint: Pinnacle:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+  J_M2:
+    ref: J30
+    description: M.2 3042 B-key LTE modem socket
+    mpn: 2199230-4
+    footprint: Pinnacle:CONN_M2_BKEY
+    pins:
+    - pin: '1'
+      net: +3V3_M2
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: +3V3_M2
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: +3V3_M2
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: +3V3_M2
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '9'
+      net: USB_M2_DP
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '10'
+      net: USB_M2_DM
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '11'
+      net: M2_RESET_N
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '12'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '13'
+      net: SIM_DATA_M
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '14'
+      net: SIM_CLK_M
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '15'
+      net: SIM_RST_M
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '16'
+      net: SIM_VDD_M
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '17'
+      net: M2_W_DISABLE
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '19'
+      net: +3V3_M2
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '20'
+      net: +3V3_M2
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '21'
+      net: +3V3_M2
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '22'
+      net: +3V3_M2
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '23'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '24'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '25'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '26'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '27'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '28'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '29'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+    - pin: '30'
+      net: GND
+      mpn: 2199230-4
+      footprint: Pinnacle:CONN_M2_BKEY
+      variant: FULL
+      dnp: false
+  J_ANT_WIFI:
+    ref: J29
+    description: Wi-Fi/BT U.FL antenna
+    mpn: U.FL-R-SMT-1(10)
+    footprint: Pinnacle:CONN_UFL
+    pins:
+    - pin: '1'
+      net: WIFI_RF
+      mpn: U.FL-R-SMT-1(10)
+      footprint: Pinnacle:CONN_UFL
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: U.FL-R-SMT-1(10)
+      footprint: Pinnacle:CONN_UFL
+      variant: FULL
+      dnp: false
+  SW_BOOT:
+    ref: SW1
+    description: Boot-mode DIP, first articles only
+    mpn: TDA04H0SB1
+    footprint: Pinnacle:CONN_DIP4
+    pins:
+    - pin: '1'
+      net: BOOT_SW0
+      mpn: TDA04H0SB1
+      footprint: Pinnacle:CONN_DIP4
+      variant: DNP_PROD
+      dnp: true
+    - pin: '2'
+      net: BOOT_SW1
+      mpn: TDA04H0SB1
+      footprint: Pinnacle:CONN_DIP4
+      variant: DNP_PROD
+      dnp: true
+    - pin: '3'
+      net: BOOT_SW2
+      mpn: TDA04H0SB1
+      footprint: Pinnacle:CONN_DIP4
+      variant: DNP_PROD
+      dnp: true
+    - pin: '4'
+      net: BOOT_SW3
+      mpn: TDA04H0SB1
+      footprint: Pinnacle:CONN_DIP4
+      variant: DNP_PROD
+      dnp: true
+    - pin: '5'
+      net: +3V3_SOC
+      mpn: TDA04H0SB1
+      footprint: Pinnacle:CONN_DIP4
+      variant: DNP_PROD
+      dnp: true
+    - pin: '6'
+      net: +3V3_SOC
+      mpn: TDA04H0SB1
+      footprint: Pinnacle:CONN_DIP4
+      variant: DNP_PROD
+      dnp: true
+    - pin: '7'
+      net: +3V3_SOC
+      mpn: TDA04H0SB1
+      footprint: Pinnacle:CONN_DIP4
+      variant: DNP_PROD
+      dnp: true
+    - pin: '8'
+      net: +3V3_SOC
+      mpn: TDA04H0SB1
+      footprint: Pinnacle:CONN_DIP4
+      variant: DNP_PROD
+      dnp: true
+  SW_REC:
+    ref: SW3
+    description: Recovery button GPIO_IO16
+    mpn: KMR231NG LFS
+    footprint: Pinnacle:CONN_TACT
+    pins:
+    - pin: '1'
+      net: REC_BTN_N
+      mpn: KMR231NG LFS
+      footprint: Pinnacle:CONN_TACT
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: KMR231NG LFS
+      footprint: Pinnacle:CONN_TACT
+      variant: ALL
+      dnp: false
+  SW_RST:
+    ref: SW2
+    description: POR_B reset pinhole switch
+    mpn: KMR231NG LFS
+    footprint: Pinnacle:CONN_TACT
+    pins:
+    - pin: '1'
+      net: POR_B
+      mpn: KMR231NG LFS
+      footprint: Pinnacle:CONN_TACT
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: KMR231NG LFS
+      footprint: Pinnacle:CONN_TACT
+      variant: ALL
+      dnp: false
+  SW_TAMP:
+    ref: SW4
+    description: Cover tamper switch
+    mpn: D2F-01
+    footprint: Pinnacle:CONN_SWTAMP
+    pins:
+    - pin: '1'
+      net: TAMPER_SW
+      mpn: D2F-01
+      footprint: Pinnacle:CONN_SWTAMP
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: D2F-01
+      footprint: Pinnacle:CONN_SWTAMP
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: D2F-01
+      footprint: Pinnacle:CONN_SWTAMP
+      variant: ALL
+      dnp: false
+  H1:
+    ref: H1
+    description: Plated M3 mounting hole bonded to PE
+    mpn: M3 PE
+    footprint: Pinnacle:MountingHole_PE
+    pins:
+    - pin: '1'
+      net: GND_PE
+      mpn: M3 PE
+      footprint: Pinnacle:MountingHole_PE
+      variant: ALL
+      dnp: false
+  H2:
+    ref: H2
+    description: Plated M3 mounting hole bonded to PE
+    mpn: M3 PE
+    footprint: Pinnacle:MountingHole_PE
+    pins:
+    - pin: '1'
+      net: GND_PE
+      mpn: M3 PE
+      footprint: Pinnacle:MountingHole_PE
+      variant: ALL
+      dnp: false
+  H3:
+    ref: H3
+    description: Plated M3 mounting hole bonded to PE
+    mpn: M3 PE
+    footprint: Pinnacle:MountingHole_PE
+    pins:
+    - pin: '1'
+      net: GND_PE
+      mpn: M3 PE
+      footprint: Pinnacle:MountingHole_PE
+      variant: ALL
+      dnp: false
+  H4:
+    ref: H4
+    description: NPTH 3.2 mm mains-zone plastic screw hole
+    mpn: EJOT PT K30x8 PA66
+    footprint: Pinnacle:MountingHole_NPTH
+    pins: []

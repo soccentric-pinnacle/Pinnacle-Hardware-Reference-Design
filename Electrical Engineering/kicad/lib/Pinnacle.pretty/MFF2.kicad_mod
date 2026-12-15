@@ -1,0 +1,140 @@
+(footprint "MFF2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "16558ed6-0853-41e6-b09b-e5bb88dae96d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "MFF2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ccf348d1-3c76-44bf-9291-940e20634099")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b296dfbe-f00f-44d9-9f5c-d8d061d5c457")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d9014780-4803-4599-8a67-3bae90468ac6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.85 -3.35)
+		(end 2.85 3.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "3c19b1fd-2a20-4026-b29b-ac1c4edc8bb3")
+	)
+	(fp_rect
+		(start -2.5 -3)
+		(end 2.5 3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e1a6d620-af20-465e-9d74-b9e913d18d72")
+	)
+	(pad "1" smd rect
+		(at -2.35 -0.635)
+		(size 0.25 0.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ad5199cb-ad76-4998-a1ca-9d137a46336f")
+	)
+	(pad "2" smd rect
+		(at -2.35 0.635)
+		(size 0.25 0.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "fcba98e8-6e4d-42ce-b1a9-6e0b33ff382b")
+	)
+	(pad "3" smd rect
+		(at -0.635 2.85)
+		(size 0.22 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "2feeab8f-3ee2-415d-8076-a05f663920b0")
+	)
+	(pad "4" smd rect
+		(at 0.635 2.85)
+		(size 0.22 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c4eebc18-f8bf-48e9-b1ae-5d5c96739788")
+	)
+	(pad "5" smd rect
+		(at 2.35 -0.635)
+		(size 0.25 0.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "b58aeb3d-40e8-4074-ac73-a52fb01762b2")
+	)
+	(pad "6" smd rect
+		(at 2.35 0.635)
+		(size 0.25 0.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c3dbbc1d-fa1f-4ccc-ae14-937306d72471")
+	)
+	(pad "7" smd rect
+		(at -0.635 -2.85)
+		(size 0.22 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "00fa2c72-c225-4ac9-a0c3-03cfa910f64d")
+	)
+	(pad "8" smd rect
+		(at 0.635 -2.85)
+		(size 0.22 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "16ff2056-7903-4a0d-807c-c1382bef6e7f")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Pinnacle.3dshapes/MFF2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

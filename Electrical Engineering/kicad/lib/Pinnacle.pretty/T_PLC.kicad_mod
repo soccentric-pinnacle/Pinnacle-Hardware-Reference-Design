@@ -1,0 +1,112 @@
+(footprint "T_PLC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "521cb4c4-325c-4dfe-9b19-822d78a8847c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "T_PLC"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "794315db-06dc-409d-8bb9-9ef5326e7216")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "178a5d50-da85-4cde-8d1e-0d66100fa970")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "986cb250-5df9-474a-a054-d5921544621a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -4.35 -4.35)
+		(end 4.35 4.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2342ab18-689f-4f8a-ad1c-a233e09b9d6c")
+	)
+	(fp_rect
+		(start -4 -4)
+		(end 4 4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "98517ef1-8e86-4dd5-a840-579011668741")
+	)
+	(pad "1" smd rect
+		(at -1.27 -3.85)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "40b98433-c899-40c6-8765-9f76c5d8a0bb")
+	)
+	(pad "2" smd rect
+		(at 1.27 -3.85)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "84491b88-8cea-4928-8079-2a5bc77975c9")
+	)
+	(pad "3" smd rect
+		(at -1.27 3.85)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ec8d8255-70c9-437b-9254-6116c7bf6be6")
+	)
+	(pad "4" smd rect
+		(at 1.27 3.85)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "bd0e2f8f-6144-40da-b8ea-af6f414d0535")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Pinnacle.3dshapes/T_PLC.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

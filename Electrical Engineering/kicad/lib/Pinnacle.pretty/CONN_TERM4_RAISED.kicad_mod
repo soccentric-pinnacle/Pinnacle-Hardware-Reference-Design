@@ -1,0 +1,116 @@
+(footprint "CONN_TERM4_RAISED"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "96cc7d5c-dc30-4f3a-9234-8cbf03f2acef")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "CONN_TERM4_RAISED"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "7732cae1-3faf-46b1-9c6d-5abdd1f86fad")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "48f0a0c2-1e40-4572-9fb8-916f7fcd0b53")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0b7df43f-3967-4c84-9a37-157a24da647e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -8.05 -6.25)
+		(end 8.05 6.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5704749d-369a-495c-90f6-875d91a5e510")
+	)
+	(fp_rect
+		(start -7.8 -6)
+		(end 7.8 6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c07daf37-cae4-4b3a-a2ef-b8cd35673036")
+	)
+	(pad "1" thru_hole circle
+		(at -5.25 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "be3f18c1-82ac-4134-8dec-18e252894253")
+	)
+	(pad "2" thru_hole circle
+		(at -1.75 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "375658ac-cddb-4ea4-9fdb-82f066c2e28f")
+	)
+	(pad "3" thru_hole circle
+		(at 1.75 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3bcb6e8c-cda9-49b5-a25d-c125e3eb942a")
+	)
+	(pad "4" thru_hole circle
+		(at 5.25 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a3a6b85e-4763-4b3e-8015-cf422ded7d3a")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_TERM4_RAISED.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,17 @@
+Part,Qty,Material/Process,Finish,Source
+Base,1,PC V-0 CTI>=600 injection moulded,RAL 7035 base / RAL 7016 cover; marking moulded,make
+FrontCover,1,PC V-0 CTI>=600 injection moulded,RAL 7035 base / RAL 7016 cover; marking moulded,make
+MainsShield,1,PC V-0 CTI>=600 injection moulded,RAL 7035 base / RAL 7016 cover; marking moulded,make
+CardFlap,1,PC V-0 smoke injection moulded,RAL 7035 base / RAL 7016 cover; marking moulded,make
+PlungerREC,1,PC injection moulded,RAL 7035 base / RAL 7016 cover; marking moulded,make
+"PE spring, stainless 1.4310",1,Pinnacle PE-spring rev-A,Soccentric,custom drawing
+PT K30x8 A2 Torx screw,3,EJOT PT K30x8 WN 5412,EJOT,purchased
+PA66 plastic-forming screw,1,EJOT PT K30x8 PA66,EJOT,purchased
+M.2 standoff + M2x3 screw,1,Wurth 9774015243R + M2x3,Wurth,EE BOM M2_SO
+Thermal pad 1.5 mm 20x30,1,Bergquist GP3000S30 1.5 mm,Bergquist,purchased
+Light-pipe array 4x dia 3.0 L=26.9,1,Bivar LPV4-0300D,Bivar,EE BOM LP1
+Light-pipe single dia 3.0 L=26.9,1,Bivar LPV1-0300D,Bivar,EE BOM LP2
+Pluggable terminal plugs (coding set),1,Phoenix GMSTB/MSTB/MC/FMC set,Phoenix Contact,per EE BOM
+SMA/RP-SMA bulkhead + cables,3,Amphenol RF 336306-12-0150 / 132289,Amphenol RF,EE ANT1-3 FULL
+Seal wire + lead seal,1,Installer seal kit,Generic,purchased
+Rating / hazard / card labels,3,3M 7871 laser labels,3M,purchased

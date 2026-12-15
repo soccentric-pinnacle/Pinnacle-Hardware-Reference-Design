@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<text x="8" y="14" font-family="Arial" font-size="3.2">PINNACLE REV-A ENCLOSURE ASSEMBLY INSTRUCTIONS</text>
+<text x="8" y="20" font-family="Arial" font-size="3.2">1. Fit PE spring in Base pocket under H1; verify contact to H1 bottom pad and DIN rail.</text>
+<text x="8" y="26" font-family="Arial" font-size="3.2">2. Insert PCB into Base guide slots (capture 1.0 mm/side), over barrier ribs; seat on H1-H4 bosses.</text>
+<text x="8" y="32" font-family="Arial" font-size="3.2">3. Fit 3x EJOT PT K30x8 A2 screws at H1-H3 (0.4 N*m) and 1x PA66 screw at H4.</text>
+<text x="8" y="38" font-family="Arial" font-size="3.2">4. FULL: fit M.2 thermal pad 1.5 mm on module; STD: skip boss pad.</text>
+<text x="8" y="44" font-family="Arial" font-size="3.2">5. Fit light pipes LP1/LP2 into cover holes; fit antennas ANT1-3 (FULL) or blanks (STD).</text>
+<text x="8" y="50" font-family="Arial" font-size="3.2">6. Fit FrontCover between walls; engage cover rib in base rib groove; press tamper finger to SW_TAMP.</text>
+<text x="8" y="56" font-family="Arial" font-size="3.2">7. Fit Plunger_REC through dia 4.6 hole; verify 0.3 mm radial gap and free travel.</text>
+<text x="8" y="62" font-family="Arial" font-size="3.2">8. Fit CardFlap on bottom-wall hinge over SD/SIM slots; verify card latch travel 2.0 mm.</text>
+<text x="8" y="68" font-family="Arial" font-size="3.2">9. Fit MainsShield over bottom mains plugs; fit installer seal wire through seal lugs.</text>
+<text x="8" y="74" font-family="Arial" font-size="3.2">10. Hi-pot 100%: 3.0 kV AC 60 s (or 4.2 kV DC), all mains shorted vs all SELV shorted, trip 1 mA.</text>
+<text x="8" y="80" font-family="Arial" font-size="3.2">11. Apply rating / hazard / card labels; verify IP20 finger-safe with plugs removed.</text>
+<text x="8" y="86" font-family="Arial" font-size="3.2">Torques: PT K30 0.4 N*m; M2 0.25 N*m. Contact <<CONTACT>>.</text>
+</svg>

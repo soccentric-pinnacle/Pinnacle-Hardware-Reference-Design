@@ -1,0 +1,226 @@
+# soccentric-pinnacle — EE/ME interface contract (single source of truth for geometry)
+# Product: Pinnacle rev-A EV-charge controller / energy gateway, NXP i.MX 93 (MIMX9352CVTXMAB ⚠, 14 x 14 mm, 0.65 mm, industrial) chip-down.
+# DIN-rail module, 12 modules (210 mm). Units mm.
+# PCB frame: origin = PCB lower-left corner, PCB bottom face Z = 0, top face Z = board.thickness. +X along the rail, +Y up, +Z toward the front cover.
+# z_datum = pcb_top: every z_center, height and plug z-range below is measured from the PCB TOP face (ISS-024).
+# Enclosure frame (enclosure_reference): same X/Y; Z_enc = 0 at the INNER face of the base back wall (ISS-047).
+# The board has a MAINS ZONE (metering front end + contactor-relay contacts) in the lower-left corner, separated from
+# SELV by reinforced insulation: an 8.0 mm copper-free band that contains a routed slot (ISS-022/023).
+# Schema 2 (review 2026-12-08): every placed item has a body size and height; terminals have facing / mating direction,
+# plug envelope and wall-window rule; front items have plug envelopes and a cover-opening rule; keep-outs list members /
+# straddle / excluded parts; heat_sources are the EE power budget per BOM ref (ISS-026/032/051).
+# pinout.yaml (netlist pin map, read by check_pinout_yaml.py) is a DIFFERENT file; this file is geometry only (ISS-054).
+schema_version: 2
+product: Pinnacle
+revision: A
+z_datum: pcb_top
+board:
+  width: 202.0
+  height: 100.0
+  thickness: 1.6
+  thickness_tol: 0.10                  # fab note: 1.6 +/- 0.10 (ISS-045)
+  layers: 10                           # ISS-043
+  corner_radius: 1.5
+  side_keepout: {width: 2.5}           # X edges: no components (board captured 1.0 mm in the housing guide slots)
+  component_height_max_top: 23.0       # cover inner face is 24.4 above the PCB top; >= 1.0 air (ME rule D) + 0.4 tolerance
+  component_height_max_bottom: 2.5     # PCB bottom is 6.0 above the inner back face; PE spring and boss heads need the rest
+  edge_rules: {x_edges_outer_copper: 1.5, x_edges_planes: 2.0, y_edges_outer_copper: 0.5, y_edges_planes: 1.0, note: "One rule (ISS-048). Y-edge connector pads may reach the edge by footprint. Encoded as a KiCad custom rule and in check_placement.py"}
+  min_web: 1.5                         # minimum moulded PC between two openings after clearance
+mains_zone:
+  outline: {x1: 2.5, y1: 0.0, x2: 80.0, y2: 40.0}     # mains copper only inside this rectangle
+  reinforced_gap: 8.0                  # creepage and clearance, measured from the outline to the nearest SELV copper, all layers
+  selv_boundary: [[88.0, 0.0], [88.0, 48.0], [0.0, 48.0]]   # SELV copper only at x >= 88.0 or y >= 48.0
+  gap_band:                            # copper-free band (all layers); only the bridge_parts may cross it
+    - {x1: 80.0, y1: 0.0, x2: 88.0, y2: 48.0}
+    - {x1: 0.0, y1: 40.0, x2: 88.0, y2: 48.0}
+  slot:                                # routed through-slots, width 2.0, given as explicit rectangles (centreline x = 84.0 / y = 44.0)
+    width: 2.0
+    width_tol: 0.10
+    segments:
+      - {x1: 83.0, y1: 1.0, x2: 85.0, y2: 16.0}       # below U_ISOM1
+      - {x1: 83.0, y1: 40.0, x2: 85.0, y2: 45.0}      # above U_ISOM2, joins the horizontal leg
+      - {x1: 37.5, y1: 43.0, x2: 85.0, y2: 45.0}      # right of K2
+      - {x1: 17.5, y1: 43.0, x2: 22.5, y2: 45.0}      # between K1 and K2
+    note: "No slot under the bridge parts; there the part body is the barrier and the cover rib steps down over it (ME 7)"
+  bridge_parts: [U_ISOM1, U_ISOM2, K1, K2]   # reinforced isolators (x = 84) and relays (y = 44) straddle the band
+  internal_phase_gap: 4.0              # MAINS_L1/L2/L3/N voltage nets to each other (400 V functional)
+  ct_nets_gap: 0.5                     # MAINS_CT* to MAINS_CT*: CT secondaries all sit at N potential (< 1 V apart, ISS-021); MAINS_CT* to MAINS_L*: 4.0
+  pe_in_mains_zone: false              # no PE-referenced part in the mains zone; L-E surge is held by the reinforced barrier (ISS-010/011)
+mounting_holes:
+  - {ref: H1, x: 112.0, y: 62.0, drill: 3.2, pad: 6.0, net: GND_PE, keepout_radius: 4.0, screw: "PT K30x8 A2 (EJOT) into the base boss; PE spring from the bottom pad to the DIN rail"}
+  - {ref: H2, x: 195.5, y: 56.0, drill: 3.2, pad: 6.0, net: GND_PE, keepout_radius: 4.0, screw: "PT K30x8 A2"}
+  - {ref: H3, x: 40.0, y: 86.0, drill: 3.2, pad: 6.0, net: GND_PE, keepout_radius: 4.0, screw: "PT K30x8 A2"}
+  - {ref: H4, x: 66.0, y: 25.0, drill: 3.2, pad: null, plated: false, net: null, keepout_radius: 4.0, screw: "PA66 plastic-forming screw into a plastic boss; head covered by the cover rib", note: "NPTH, no copper annulus (ISS-049); mains zone, all surrounding copper is mains, so the keep-out is mechanical (head 6.0 + 1.0)"}
+enclosure_reference:   # ME params read these values; they are never retyped (ME 4)
+  concept: "12-module moulded PC (UL 94 V-0, CTI >= 600) DIN housing: BASE (back wall, TS35 latch, PE spring, guide slots, terminal windows, CardFlap, internal mains barrier rib through the board slot) + FRONT COVER (light-pipe holes, RJ45/USB/LVDS/touch/NFC openings, 3 antenna bulkheads, REC plunger, RST pinhole, cover rib, sealing lugs) + MAINS SHIELD"
+  housing_outer_x: [-4.0, 206.0]       # 12 modules = 210
+  housing_outer_y: [-3.0, 103.0]
+  wall_t: 2.0                          # 2.5 at the mains windows
+  back_t: 2.5
+  pcb_bottom_z: 6.0                    # PCB bottom above the INNER back face (Z_enc); PCB top Z_enc 7.6
+  front_in: 26.0                       # PCB bottom to the cover INNER face (Z_enc 32.0); PCB top to cover inner = 24.4
+  front_t: 2.5                         # cover outer face Z_enc 34.5
+  depth_main: 37.0                     # = back_t + pcb_bottom_z + front_in + front_t (ME asserts it)
+  guide_slot: {depth: 1.25, width: 2.0, width_tol: 0.05, bottom_x: [-0.25, 202.25], note: "board captured 1.0 mm per side; 1.7 max board -> 0.15/side min (ISS-045)"}
+  mains_barrier_rib: {t: 1.5, t_tol: [-0.05, 0.0], overlap_with_cover_rib: 3.0, min_gap_per_side: 0.20, note: "rib 1.45-1.50 in a 1.90-2.10 slot: 0.20 min / 0.33 max per side (ISS-046)"}
+  din_rail: "TS35 EN 60715, rail centre at Y = 50"
+  internal_air_limit_c: 75.0           # binding parts: relays (85 °C) and LTE module case (85 °C) minus their own rise
+  conductance_w_per_k: 0.65            # 0.42 surfaces + 0.23 vents (ME 8) ⚠ prototype test
+  ambient_rating: "-30...+50 °C operating around the module (FULL above +45 °C: power manager caps the sustained internal dissipation at 16.0 W); storage -40...+85 °C"
+  vents: "SELV region only (IP20 finger-safe slots 1.5 wide): inlet = cover-face slots y 2-10, x 100-150 + bottom wall x 152-159; outlet = top wall x 135-200"
+terminals:
+  # Right-angle pluggable headers on the PCB top; the plug leaves through an END WALL window (facing = plug direction).
+  # Body: rear tier occupies the 10 mm next to the edge, front tier the 12 mm behind it (raised pin axis).
+  # Window in the end wall = plug envelope + 0.5 mm per side (moulded rule). plug_w = n x pitch + 1.6. z values above the PCB top.
+  # MSTBA / GMSTBA / MCV naming ⚠: the angled (horizontal-entry) header family is chosen at phase 2 with its drawing (ISS-025).
+  top:     # Y = 100, SELV, facing +Y
+    - {ref: J_CP,   tier: rear,  x_start: 6.0,   pitch: 3.5,  z_center: 4.0,  plug_h: 8.0,  body_d: 10.0, height: 9.0,  facing: "+Y", pins: [CP, PE, PP, PE], mpn: "Phoenix MC 1,5/4-G-3,5 + FMC 1,5/4-ST-3,5 ⚠", label: "CP / PP (IEC 61851)"}
+    - {ref: J_LOCK, tier: rear,  x_start: 24.2,  pitch: 3.5,  z_center: 4.0,  plug_h: 8.0,  body_d: 10.0, height: 9.0,  facing: "+Y", pins: [LOCK_A, LOCK_B, LOCK_FB, LOCK_FB_COM], mpn: "Phoenix MC 1,5/4-G-3,5 ⚠", label: "SOCKET LOCK"}
+    - {ref: J_TEMP, tier: rear,  x_start: 42.3,  pitch: 3.5,  z_center: 4.0,  plug_h: 8.0,  body_d: 10.0, height: 9.0,  facing: "+Y", pins: [PT1_A, PT1_B, PT2_A, PT2_B], mpn: "Phoenix MC 1,5/4-G-3,5 ⚠", label: "SOCKET TEMP PT1000"}
+    - {ref: J_RCD,  tier: rear,  x_start: 60.4,  pitch: 3.5,  z_center: 4.0,  plug_h: 8.0,  body_d: 10.0, height: 9.0,  facing: "+Y", pins: [RCD_24V, RCD_0V, RCD_TEST, RCD_FAULT, RCD_PWM], mpn: "Phoenix MC 1,5/5-G-3,5 ⚠", label: "RDC-DD 6 mA DC MODULE"}
+    - {ref: J_FB,   tier: rear,  x_start: 82.0,  pitch: 3.5,  z_center: 4.0,  plug_h: 8.0,  body_d: 10.0, height: 9.0,  facing: "+Y", pins: [FB1, FB2, FB_24V, FB_0V], mpn: "Phoenix MC 1,5/4-G-3,5 ⚠", label: "CONTACTOR FEEDBACK 24 V"}
+    - {ref: J_DIO,  tier: rear,  x_start: 100.1, pitch: 3.5,  z_center: 4.0,  plug_h: 8.0,  body_d: 10.0, height: 9.0,  facing: "+Y", pins: [DI1, DI2, DI3, DI4, DI_COM, DO1, DO2, 24V_OUT, 0V_FIELD], mpn: "Phoenix MC 1,5/9-G-3,5 ⚠", label: "DI 1-4 (COM) / DO 1-2 0.25 A / 24 V OUT"}
+    - {ref: J_PWR,  tier: front, x_start: 100.0, pitch: 5.08, z_center: 15.5, plug_h: 10.0, body_d: 12.0, height: 21.0, facing: "+Y", pins: [VIN, VIN, "0V", PE], mpn: "Phoenix MSTB 5,08 angled header, raised pin axis 15.5 ⚠ + MSTB 2,5/4-ST-5,08", label: "9-36 V DC AUX SUPPLY (24 V AC NOT SUPPORTED)"}
+    - {ref: J_SPK,  tier: front, x_start: 6.0,   pitch: 3.5,  z_center: 15.5, plug_h: 8.0,  body_d: 12.0, height: 20.0, facing: "+Y", pins: [SPK+, SPK-], mpn: "Phoenix MC 3,5 angled header, raised ⚠", label: "SPEAKER 4-8 OHM 2 W"}
+  bottom:  # Y = 0, facing -Y
+    - {ref: J_MAINS, tier: rear,  x_start: 8.1,  pitch: 7.62, z_center: 4.0,  plug_h: 12.0, body_d: 10.0, height: 10.0, facing: "-Y", pins: [L1, L2, L3, N], mpn: "Phoenix GMSTBA 2,5/4-G-7,62 + GMSTB 2,5/4-ST-7,62 ⚠ (630 V)", label: "METER VOLTAGE L1 L2 L3 N", zone: mains, creepage_pin_to_pin: "5.8 ⚠ drawing"}
+    - {ref: J_CT,    tier: rear,  x_start: 41.5, pitch: 5.08, z_center: 4.0,  plug_h: 10.0, body_d: 10.0, height: 10.0, facing: "-Y", pins: [CT1+, CT1-, CT2+, CT2-, CT3+, CT3-, CTN+, CTN-], mpn: "Phoenix MSTBA 2,5/8-G-5,08 ⚠ (320 V)", label: "CT INPUTS (MAINS POTENTIAL) 2000:1-2500:1, <= 50 mA", zone: mains, creepage_pin_to_pin: "3.0 ⚠ drawing", note: "all CT nets at N potential (ISS-021)"}
+    - {ref: J_K1,    tier: front, x_start: 12.0, pitch: 5.08, z_center: 17.5, plug_h: 10.0, body_d: 12.0, height: 23.0, facing: "-Y", pins: [K1_NO, K1_COM], mpn: "Phoenix MSTB 5,08 angled header, raised pin axis 17.5 ⚠", label: "CONTACTOR 1 COIL 230 V AC 5 A", zone: mains}
+    - {ref: J_K2,    tier: front, x_start: 44.0, pitch: 5.08, z_center: 17.5, plug_h: 10.0, body_d: 12.0, height: 23.0, facing: "-Y", pins: [K2_NO, K2_COM], mpn: "Phoenix MSTB 5,08 angled header, raised pin axis 17.5 ⚠", label: "CONTACTOR 2 COIL 230 V AC 5 A", zone: mains}
+    - {ref: J_CAN,   tier: rear,  x_start: 104.0, pitch: 3.5, z_center: 4.0,  plug_h: 8.0,  body_d: 10.0, height: 9.0,  facing: "-Y", pins: [CAN1_H, CAN1_L, GND_ISO1, CAN2_H, CAN2_L, GND_ISO2], mpn: "Phoenix MC 1,5/6-G-3,5 ⚠", label: "CAN-FD 1-2 (isolated)"}
+    - {ref: J_485,   tier: rear,  x_start: 130.0, pitch: 3.5, z_center: 4.0,  plug_h: 8.0,  body_d: 10.0, height: 9.0,  facing: "-Y", pins: [RS485_1A, RS485_1B, GND_ISO3, RS485_2A, RS485_2B, GND_ISO4], mpn: "Phoenix MC 1,5/6-G-3,5 ⚠", label: "RS-485 1-2 (isolated)"}
+card_slots:   # push-push holders at the bottom edge, card inserted along +Y through slots in the bottom wall behind the CardFlap (ISS-028)
+  - {ref: J_SD,  x: 168.0, y: 7.5, body_w: 14.0, body_d: 15.0, height: 1.9, mouth_overhang: 0.5, card: {w: 11.0, t: 1.0}, slot: {w: 12.0, z1: 0.4, z2: 2.4}, wall_t_local: 1.2, card_recess: 1.7, latch_travel: 2.0, mpn: "Molex 104031-0811 (push-push) ⚠ drawing", label: "SD"}
+  - {ref: J_SIM, x: 186.0, y: 7.5, body_w: 13.0, body_d: 15.0, height: 1.4, mouth_overhang: 0.5, card: {w: 8.8, t: 0.67}, slot: {w: 9.8, z1: 0.3, z2: 1.7}, wall_t_local: 1.2, card_recess: 1.7, latch_travel: 2.0, mpn: "Molex 104224-0820 (push-push) ⚠ drawing", label: "SIM", variant: FULL}
+front_items:  # parts reached through the FRONT COVER (mating along -Z). opening = rule source + 0.5 mm per side (moulded).
+  - {ref: J_ETH1, desc: "GbE ENET_QOS (TSN) RJ45 vertical magjack", mpn: "Würth WE-RJ45 vertical 1000BASE-T magjack ⚠ (one PN with drawing at phase 2)", x: 136.0, y: 80.0, body_w: 16.5, body_d: 14.0, height: 16.5, rule: body, cutout_w: 17.5, cutout_h: 15.0, mate: rj45, label: "ETH1 TSN"}
+  - {ref: J_ETH2, desc: "GbE ENET RJ45 vertical magjack", mpn: "same as J_ETH1 ⚠", x: 156.0, y: 80.0, body_w: 16.5, body_d: 14.0, height: 16.5, rule: body, cutout_w: 17.5, cutout_h: 15.0, mate: rj45, label: "ETH2"}
+  - {ref: J_USBA, desc: "USB-A 2.0 host vertical (USB2514B port 1); plug overmould passes the cover tunnel (receptacle mouth 10.4 below the cover inner face)", mpn: "Würth 614004190021 ⚠ (vertical type A)", x: 175.0, y: 80.0, body_w: 15.0, body_d: 7.5, height: 14.0, rule: plug, plug: {w: 16.0, h: 8.0}, cutout_w: 17.0, cutout_h: 9.0, mate: usba_plug, label: "USB"}
+  - {ref: J_SVC,  desc: "Service USB-C vertical (UFP): USB2422 -> FT4232H + i.MX 93 USB1 serial download", mpn: "Würth 632723300011 ⚠", x: 193.0, y: 84.0, body_w: 9.0, body_d: 7.5, height: 7.5, rule: plug, plug: {w: 12.35, h: 6.5}, cutout_w: 13.35, cutout_h: 7.5, mate: usbc_plug, label: "SERVICE"}
+  - {ref: J_LVDS, desc: "LVDS 4-lane + USB touch display harness, locking 40-pin (I-PEX CABLINE-VS)", mpn: "I-PEX 20455-040E-12R ⚠", x: 186.0, y: 48.0, body_w: 24.0, body_d: 5.0, height: 2.0, rule: plug, plug: {w: 24.0, h: 6.0}, cutout_w: 25.0, cutout_h: 7.0, mate: ipex_cabline_vs_40, label: "DISPLAY"}
+  - {ref: J_TOUCH, desc: "USB touch / HMI button board (USB2514B port 3), JST GH 5-pin vertical", mpn: "JST BM05B-GHS-TBT ⚠", x: 186.0, y: 38.0, body_w: 8.0, body_d: 6.0, height: 4.3, rule: plug, plug: {w: 8.5, h: 4.6}, cutout_w: 9.5, cutout_h: 5.6, mate: jst_gh_5, label: "TOUCH"}
+  - {ref: J_NFC,  desc: "PN5180 50-ohm antenna port, MMCX vertical (FULL)", mpn: "Amphenol 908-22100 ⚠", x: 196.0, y: 40.0, body_w: 4.5, body_d: 4.5, height: 4.5, rule: plug, plug: {d: 4.0}, cutout_shape: circle, cutout_d: 5.0, mate: mmcx_plug, label: "NFC", variant: FULL}
+  - {ref: SW_RST, desc: "POR_B reset, pinhole (switch to GND on the open-drain POR_B net)", mpn: "C&K KMR231NG LFS ⚠", x: 178.0, y: 22.0, body_w: 6.0, body_d: 6.0, height: 2.5, rule: tool, cutout_shape: circle, cutout_d: 1.5, access: pinhole, tool_travel: 22.4, label: "RST"}
+  - {ref: SW_REC, desc: "Recovery button (GPIO_IO16, active low)", mpn: "C&K KMR231NG LFS ⚠", x: 188.0, y: 22.0, body_w: 6.0, body_d: 6.0, height: 2.5, rule: plunger, cutout_shape: circle, cutout_d: 4.6, access: plunger, plunger_d: 4.0, label: "REC"}
+antennas:     # SMA bulkheads in the FRONT COVER (FULL; moulded blanks on STD). Cables: LTE from the M.2 module MHF4 connectors, Wi-Fi from J_ANT_WIFI (ISS-027)
+  pitch_min: 14.0
+  items:
+    - {ref: ANT1, use: "LTE main", x: 50.0, y: 70.0, type: SMA, hole_d: 6.5, d_flat: 5.8, nut_af: 8.0, wrench_envelope_d: 14.0, depth_inside: 10.0, variant: FULL}
+    - {ref: ANT2, use: "LTE diversity", x: 66.0, y: 70.0, type: SMA, hole_d: 6.5, d_flat: 5.8, nut_af: 8.0, wrench_envelope_d: 14.0, depth_inside: 10.0, variant: FULL}
+    - {ref: ANT3, use: "Wi-Fi/BT", x: 82.0, y: 70.0, type: RP-SMA, hole_d: 6.5, d_flat: 5.8, nut_af: 8.0, wrench_envelope_d: 14.0, depth_inside: 10.0, variant: FULL}
+  note: "dimensions ⚠ bulkhead drawing; bulkhead bodies sit above J_M2 (module top 4.5, bulkhead bottom 14.4 above the PCB top)"
+leds:   # one table: ref, colour, package, driver, pipe, legend (ISS-030). All top side, light_pipe_axis +Z
+  light_pipe_axis: "+Z"
+  items:
+    - {ref: LED_PWR, x: 146.0, y: 95.0, size: [1.6, 0.8], color: green, package: "0603 SMD", driver: "resistor to +3V3_SOC (on whenever 3V3 is present)", pipe: P1, legend: "PWR"}
+    - {ref: LED_SYS, x: 152.0, y: 95.0, size: [1.6, 0.8], color: green, package: "0603 SMD", driver: "GPIO_IO14 (gpiochip0 line 14 ⚠ verify with gpiodetect)", pipe: P2, legend: "SYS"}
+    - {ref: LED_CHG, x: 158.0, y: 95.0, size: [2.0, 2.0], color: RGB, package: "one RGB package 2.0 x 2.0 (common anode) ⚠", driver: "PCA9633 0x62 ch0 R, ch1 G, ch2 B", pipe: P3, legend: "CHARGE"}
+    - {ref: LED_LTE, x: 164.0, y: 95.0, size: [1.6, 0.8], color: amber, package: "0603 SMD", driver: "PCA9633 ch3 (FULL; DNP on STD)", pipe: P4, legend: "LTE"}
+    - {ref: LED_MTR, x: 96.0, y: 34.0, size: [1.6, 0.8], color: red, package: "0603 SMD", driver: "ADE9000 CF1 through U_ISOM2, SELV side, 1000 imp/kWh", pipe: P5, legend: "imp/kWh"}
+light_pipe:   # purchased PCB-mounted rigid pipes held by their own PCB holder over the LED (ISS-029); the cover hole only locates the tip
+  od: 3.0
+  hole_d: 3.1                          # OD + 0.10 (ME rule D)
+  led_pitch_min: 6.0                   # P1-P4 at 6.0 pitch: web 2.9
+  length: 26.9                         # PCB top to cover outer face (24.4 + 2.5), tip flush
+  part: "Bivar / Dialight PCB-mount vertical light pipe, Ø3.0, 4-position array (P1-P4) + single (P5) ⚠ length to order"
+internal_parts:   # size = [X, Y] body incl. pads; height above its board face (PCB top). Contract-critical subset; check_placement.py reports the uncovered count
+  # mains zone
+  - {ref: U_ADE,   desc: "ADE9000 3-phase metering AFE (AGND = N)", mpn: "ADI ADE9000ACPZ", x: 74.0, y: 36.0, size: [6.0, 6.0], height: 0.9, side: top, zone: mains}
+  - {ref: Y_ADE,   desc: "24.576 MHz crystal for the ADE9000", mpn: "per ADE9000 DS ⚠", x: 74.0, y: 29.0, size: [3.2, 2.5], height: 0.8, side: top, zone: mains}
+  # bridge parts (straddle the reinforced band)
+  - {ref: U_ISOM1, desc: "ISOW7841 reinforced quad isolator + isolated power (SPI to ADE9000), straddles x = 84", mpn: "TI ISOW7841DWER ⚠", x: 84.0, y: 22.5, size: [11.5, 10.5], height: 2.65, side: top}
+  - {ref: U_ISOM2, desc: "ISO7741 reinforced 4-ch isolator: IRQ0, DREADY, CF1 mains -> SELV; ADE_RESET SELV -> mains; straddles x = 84", mpn: "TI ISO7741DWR ⚠", x: 84.0, y: 33.5, size: [11.5, 10.5], height: 2.65, side: top}
+  - {ref: K1, desc: "Contactor-1 relay, reinforced coil-contact; contact pins y < 40 (mains), coil pins y > 48 (SELV), straddles y = 44", mpn: "Omron G2RL-1A-E DC12 ⚠ (reinforced rating evidence at phase 2)", x: 10.0, y: 44.0, size: [13.0, 29.0], height: 15.7, side: top}
+  - {ref: K2, desc: "Contactor-2 relay, same", mpn: "Omron G2RL-1A-E DC12 ⚠", x: 30.0, y: 44.0, size: [13.0, 29.0], height: 15.7, side: top}
+  # EV control / CP quiet zone
+  - {ref: U_CP,    desc: "CP output buffer OPA2991 (±15 V) behind the ADG1419 level switch", mpn: "TI OPA2991IDR", x: 8.0, y: 64.0, size: [5.0, 6.0], height: 1.75, side: top}
+  - {ref: U_PM15,  desc: "±15 V isolated 1 W module feeding the ±12.00 V CP references", mpn: "Murata MEJ1D0515SC ⚠", x: 14.0, y: 73.5, size: [19.5, 6.0], height: 10.2, side: top}
+  - {ref: T_PLC,   desc: "Green PHY CP coupling transformer (FULL)", mpn: "per IS32CG5317 ISO 15118-3 reference ⚠", x: 29.0, y: 63.5, size: [8.0, 8.0], height: 6.0, side: top, variant: FULL}
+  - {ref: U_PLC,   desc: "HomePlug Green PHY (FULL)", mpn: "Lumissil IS32CG5317 ⚠", x: 38.8, y: 72.0, size: [10.0, 10.0], height: 0.9, side: top, variant: FULL}
+  - {ref: U_LOCK,  desc: "Lock H-bridge on +12V_ACT, ILIM 2.5 A", mpn: "TI DRV8871DDAR", x: 30.0, y: 84.0, size: [5.0, 6.0], height: 1.7, side: top}
+  - {ref: U_PT1,   desc: "PT1000 interface 1", mpn: "ADI MAX31865ATP+", x: 50.0, y: 84.0, size: [5.0, 5.0], height: 0.8, side: top}
+  - {ref: U_PT2,   desc: "PT1000 interface 2", mpn: "ADI MAX31865ATP+", x: 57.0, y: 84.0, size: [5.0, 5.0], height: 0.8, side: top}
+  - {ref: U_CODEC, desc: "Audio codec (SAI1)", mpn: "TI TLV320AIC3104IRHBR", x: 22.0, y: 82.0, size: [5.0, 5.0], height: 1.0, side: top}
+  - {ref: U_AMP,   desc: "Class-D speaker amplifier", mpn: "TI TPA2013D1RGPR", x: 15.0, y: 82.0, size: [3.0, 3.0], height: 0.8, side: top}
+  # LTE
+  - {ref: J_M2,    desc: "M.2 3042 B-key LTE socket + module lying along X, connector at x 44, standoff at x 86 (FULL)", mpn: "M.2 B-key 3042 socket ⚠ + standoff", x: 65.0, y: 64.0, size: [42.0, 30.0], height: 4.5, side: top, variant: FULL}
+  # field I/O
+  - {ref: U_FB,    desc: "ISO1212 FB1/FB2 (field ground = 0V_FIELD)", mpn: "TI ISO1212DBQR", x: 84.0, y: 85.0, size: [6.0, 5.0], height: 1.75, side: top}
+  - {ref: U_DI1,   desc: "ISO1212 DI1/DI2 (field ground = DI_COM)", mpn: "TI ISO1212DBQR", x: 92.0, y: 85.0, size: [6.0, 5.0], height: 1.75, side: top}
+  - {ref: U_DI2,   desc: "ISO1212 DI3/DI4 (field ground = DI_COM)", mpn: "TI ISO1212DBQR", x: 92.0, y: 79.0, size: [6.0, 5.0], height: 1.75, side: top}
+  - {ref: U_DO,    desc: "2-ch high-side switch on +24V_FIELD, ILIM 0.25 A per channel", mpn: "TI TPS272C45 ⚠ (orderable suffix)", x: 122.5, y: 84.0, size: [5.0, 6.5], height: 1.2, side: top}
+  # power
+  - {ref: Q_IN1,   desc: "Input hot-swap / reverse FETs (LM74700 + LM5069)", mpn: "80 V N-FET 5x6 ⚠", x: 106.0, y: 72.0, size: [5.0, 6.0], height: 1.1, side: top}
+  - {ref: L_5V,    desc: "+5V_SYS buck inductor (LM76005)", mpn: "Coilcraft XAL1010 class ⚠", x: 94.0, y: 54.0, size: [10.0, 10.0], height: 6.0, side: top}
+  - {ref: L_12V,   desc: "+12V_ACT buck-boost inductor (LM5176)", mpn: "Coilcraft XAL1010 class ⚠", x: 94.0, y: 70.0, size: [10.0, 10.0], height: 6.0, side: top}
+  - {ref: L_24V,   desc: "+24V_FIELD buck-boost inductor (LM5176)", mpn: "Coilcraft XAL1010 class ⚠", x: 106.0, y: 52.0, size: [10.0, 10.0], height: 6.0, side: top}
+  - {ref: L_5VP,   desc: "+5V_PORT buck inductor (LM76003)", mpn: "Coilcraft XAL1010 class ⚠", x: 120.0, y: 52.0, size: [10.0, 10.0], height: 6.0, side: top}
+  - {ref: L_3V3M,  desc: "+3V3_M2 buck inductor (LM76003, FULL)", mpn: "Coilcraft XAL1010 class ⚠", x: 121.0, y: 68.0, size: [10.0, 10.0], height: 6.0, side: top, variant: FULL}
+  # SoC core
+  - {ref: U_SOC,   desc: "i.MX 93 FCBGA306 14 x 14 0.65 mm + HS_SOC pin-fin heatsink 20 x 20 x 10 on a 0.5 mm pad (envelope = heatsink)", mpn: "NXP MIMX9352CVTXMAB ⚠", x: 150.0, y: 40.0, size: [20.0, 20.0], height: 12.1, side: top, note: "only parts <= 1.0 mm high under the heatsink overhang"}
+  - {ref: U_PMIC,  desc: "PCA9451A PMIC", mpn: "NXP PCA9451AHNY", x: 132.0, y: 40.0, size: [8.0, 8.0], height: 1.0, side: top}
+  - {ref: U_DDR,   desc: "LPDDR4X 16 Gb x16", mpn: "Micron MT53E1G16D1FW-046 AIT:A ⚠", x: 166.0, y: 40.0, size: [10.0, 14.5], height: 1.0, side: top}
+  - {ref: U_EMMC,  desc: "eMMC 5.1 32 GB industrial", mpn: "Kioxia THGBMUG8C2LBAIL ⚠", x: 132.0, y: 56.0, size: [11.5, 13.0], height: 1.2, side: top}
+  - {ref: U_NOR,   desc: "Octal NOR 64 MB 1.8 V", mpn: "Macronix MX25UM51245GXDI00 ⚠", x: 146.0, y: 56.0, size: [8.0, 6.0], height: 1.0, side: top}
+  - {ref: U_PHY1,  desc: "DP83867IR (ENET_QOS, TSN MAC)", mpn: "TI DP83867IRRGZR", x: 136.0, y: 67.0, size: [7.0, 7.0], height: 1.0, side: top}
+  - {ref: U_PHY2,  desc: "DP83867IR (ENET)", mpn: "TI DP83867IRRGZR", x: 156.0, y: 67.0, size: [7.0, 7.0], height: 1.0, side: top}
+  # USB / service
+  - {ref: U_HUB4,  desc: "USB2514B 4-port hub on USB2", mpn: "Microchip USB2514BI-AEZG", x: 170.0, y: 62.0, size: [6.0, 6.0], height: 0.9, side: top}
+  - {ref: U_FT,    desc: "FT4232HQ (ch A MPSSE JTAG, B ttyLP0, C M33 console, D control)", mpn: "FTDI FT4232HQ", x: 182.0, y: 62.0, size: [9.0, 9.0], height: 0.9, side: top}
+  - {ref: U_HUB2,  desc: "USB2422 2-port service hub on J_SVC", mpn: "Microchip USB2422T/MJ", x: 191.5, y: 62.0, size: [4.0, 4.0], height: 0.9, side: top}
+  # radios
+  - {ref: U_NFC,   desc: "PN5180 NFC front end (FULL)", mpn: "NXP PN5180A0HN/C3 ⚠", x: 175.0, y: 32.0, size: [6.0, 6.0], height: 0.9, side: top, variant: FULL}
+  - {ref: U_WIFI,  desc: "Murata 2EL (IW612) Wi-Fi 6 / BT (FULL)", mpn: "Murata LBES5PL2EL ⚠", x: 193.0, y: 30.0, size: [10.0, 8.0], height: 1.4, side: top, variant: FULL}
+  - {ref: J_ANT_WIFI, desc: "U.FL for the Wi-Fi/BT bulkhead cable (FULL)", mpn: "Hirose U.FL-R-SMT-1 ⚠", x: 184.0, y: 30.0, size: [3.0, 3.0], height: 1.25, side: top, variant: FULL}
+  # isolated comms (field side toward y = 0)
+  - {ref: U_CAN1,  desc: "ISOW1044 isolated CAN FD + iso power, straddles y = 20", mpn: "TI ISOW1044DFMR ⚠", x: 107.0, y: 20.0, size: [10.5, 11.5], height: 2.65, side: top}
+  - {ref: U_CAN2,  desc: "ISOW1044, straddles y = 20", mpn: "TI ISOW1044DFMR ⚠", x: 119.0, y: 20.0, size: [10.5, 11.5], height: 2.65, side: top}
+  - {ref: U_485_1, desc: "ADM2587E isolated RS-485 + iso power, straddles y = 20", mpn: "ADI ADM2587EBRWZ", x: 132.0, y: 20.0, size: [12.8, 11.5], height: 2.65, side: top}
+  - {ref: U_485_2, desc: "ADM2587E, straddles y = 20", mpn: "ADI ADM2587EBRWZ", x: 146.0, y: 20.0, size: [12.8, 11.5], height: 2.65, side: top}
+  # connectors that leave the board inside the housing (ISS-026)
+  - {ref: J_DSI,   desc: "MIPI DSI 4-lane, 30-pin 0.5 mm FPC (co-located panel)", mpn: "Hirose FH12-30S-0.5SH(55) ⚠", x: 100.0, y: 44.0, size: [20.0, 5.0], height: 2.0, side: top}
+  - {ref: J_CAM,   desc: "MIPI CSI-2 2-lane, 22-pin 0.5 mm FPC (FULL)", mpn: "Hirose FH12-22S-0.5SH(55) ⚠", x: 119.0, y: 44.0, size: [17.0, 5.0], height: 2.0, side: top, variant: FULL}
+  - {ref: J_EXP,   desc: "2x10 1.27 mm expansion: SPI, I2C, I3C1, FlexIO1 x4, 2 GPIO, 3V3, 5V (EE 9)", mpn: "Samtec FTSH-110-01-L-DV-K ⚠", x: 105.0, y: 36.0, size: [16.0, 6.0], height: 5.0, side: top}
+  - {ref: J_JTAG,  desc: "10-pin 1.27 mm Cortex debug (JTAG + SWD), fitted on all variants", mpn: "Samtec FTSH-105-01-L-DV-K ⚠", x: 116.5, y: 36.0, size: [6.5, 6.0], height: 5.0, side: top}
+  - {ref: J_TC,    desc: "Tag-Connect TC2050-IDC-NL pads (no part)", mpn: "footprint only", x: 124.0, y: 36.0, size: [7.5, 4.0], height: 0.1, side: top}
+  - {ref: SW_BOOT, desc: "4-pos DIP BOOT_MODE[3:0] through 2.2 kOhm; DNP in production, fitted on first articles (cover removed)", mpn: "C&K TDA04H0SB1 ⚠", x: 166.0, y: 22.0, size: [10.2, 6.6], height: 2.5, side: top, variant: DNP_PROD}
+  - {ref: SW_TAMP, desc: "Cover tamper switch, pressed by a compliant cover finger (preload 1.0 mm); -> TAMPER0 + RV-3028 EVI through BAT54C", mpn: "Omron D2F-01 ⚠ (pretravel/overtravel from the drawing)", x: 194.0, y: 95.0, size: [6.0, 4.0], height: 7.0, side: top, actuation: "-Z"}
+heat_sources:   # = EE 6.2 "internal dissipation" table, per BOM refdes (ISS-032/051/074). W: typical (FULL), sustained 30-min worst case STD / FULL, peak (FULL, rail sizing).
+  # Off-board power (USB-A, display harness, field 24 V loads, lock motor, speaker) is NOT dissipated inside and is not listed. U_IN loss at 9 V input.
+  # Totals (asserted by check_thermal.py against EE 6.2): typ 6.52, sustained STD 13.47, sustained FULL 18.33, peak 27.97 W.
+  - {id: U_SOC, refs: [U_SOC, HS_SOC], x: 150, y: 40, size_x: 20, size_y: 20, w_typ: 1.00, w_sust_std: 2.00, w_sust_full: 2.00, w_peak: 2.50}
+  - {id: U_PMIC, refs: [U_PMIC], x: 132, y: 40, size_x: 8, size_y: 8, w_typ: 0.26, w_sust_std: 0.59, w_sust_full: 0.59, w_peak: 0.79}
+  - {id: U_DDR, refs: [U_DDR], x: 166, y: 40, size_x: 10, size_y: 14.5, w_typ: 0.20, w_sust_std: 0.50, w_sust_full: 0.50, w_peak: 0.60}
+  - {id: U_EMMC, refs: [U_EMMC, U_NOR], x: 139, y: 56, size_x: 25, size_y: 13, w_typ: 0.10, w_sust_std: 0.30, w_sust_full: 0.30, w_peak: 0.40}
+  - {id: J_SD, refs: [J_SD], x: 168, y: 7.5, size_x: 14, size_y: 15, w_typ: 0.00, w_sust_std: 0.30, w_sust_full: 0.30, w_peak: 0.70}
+  - {id: MISC, refs: [U_RTC, U_TPM, U_EXP, U_LED, U_TMP, U_EEP1, U_EEP2, LED_*], x: 125, y: 30, size_x: 20, size_y: 8, w_typ: 0.15, w_sust_std: 0.25, w_sust_full: 0.25, w_peak: 0.30}
+  - {id: U_PHY1, refs: [U_PHY1], x: 136, y: 67, size_x: 7, size_y: 7, w_typ: 0.45, w_sust_std: 0.55, w_sust_full: 0.55, w_peak: 0.60}
+  - {id: U_PHY2, refs: [U_PHY2], x: 156, y: 67, size_x: 7, size_y: 7, w_typ: 0.45, w_sust_std: 0.55, w_sust_full: 0.55, w_peak: 0.60}
+  - {id: U_USB, refs: [U_HUB4, U_HUB2, U_FT], x: 180, y: 62, size_x: 27, size_y: 9, w_typ: 0.30, w_sust_std: 0.70, w_sust_full: 0.70, w_peak: 0.80}
+  - {id: U_CODEC, refs: [U_CODEC, U_PT1, U_PT2], x: 40, y: 83, size_x: 40, size_y: 6, w_typ: 0.10, w_sust_std: 0.15, w_sust_full: 0.15, w_peak: 0.20}
+  - {id: U_WIFI, refs: [U_WIFI], x: 193, y: 30, size_x: 10, size_y: 8, w_typ: 0.20, w_sust_std: 0.00, w_sust_full: 0.80, w_peak: 1.50, variant: FULL}
+  - {id: U_NFC, refs: [U_NFC], x: 175, y: 32, size_x: 6, size_y: 6, w_typ: 0.05, w_sust_std: 0.00, w_sust_full: 0.20, w_peak: 1.00, variant: FULL}
+  - {id: U_PLC, refs: [U_PLC], x: 38.8, y: 72, size_x: 10, size_y: 10, w_typ: 0.30, w_sust_std: 0.00, w_sust_full: 0.60, w_peak: 0.60, variant: FULL}
+  - {id: J_M2, refs: [J_M2], x: 65, y: 64, size_x: 42, size_y: 30, w_typ: 0.30, w_sust_std: 0.00, w_sust_full: 2.50, w_peak: 3.00, variant: FULL}
+  - {id: U_AMP, refs: [U_AMP], x: 15, y: 82, size_x: 3, size_y: 3, w_typ: 0.01, w_sust_std: 0.06, w_sust_full: 0.06, w_peak: 0.50}
+  - {id: U_CAN, refs: [U_CAN1, U_CAN2], x: 113, y: 20, size_x: 23, size_y: 11.5, w_typ: 0.40, w_sust_std: 0.80, w_sust_full: 0.80, w_peak: 1.00}
+  - {id: U_485, refs: [U_485_1, U_485_2], x: 139, y: 20, size_x: 27, size_y: 11.5, w_typ: 0.21, w_sust_std: 0.84, w_sust_full: 0.84, w_peak: 1.40}
+  - {id: U_ISOM1, refs: [U_ISOM1, U_ISOM2, U_ADE], x: 84, y: 30, size_x: 12, size_y: 22, w_typ: 0.40, w_sust_std: 0.50, w_sust_full: 0.50, w_peak: 0.50}
+  - {id: U_PM15, refs: [U_PM15, U_CP, U_CPP, U_CPN], x: 14, y: 70, size_x: 20, size_y: 14, w_typ: 0.50, w_sust_std: 0.80, w_sust_full: 0.80, w_peak: 1.20}
+  - {id: K1, refs: [K1], x: 10, y: 44, size_x: 13, size_y: 29, w_typ: 0.00, w_sust_std: 0.40, w_sust_full: 0.40, w_peak: 0.40}
+  - {id: K2, refs: [K2], x: 30, y: 44, size_x: 13, size_y: 29, w_typ: 0.00, w_sust_std: 0.40, w_sust_full: 0.40, w_peak: 0.40}
+  - {id: U_DO, refs: [U_DO, U_FB, U_DI1, U_DI2], x: 103, y: 83, size_x: 40, size_y: 9, w_typ: 0.05, w_sust_std: 0.15, w_sust_full: 0.15, w_peak: 0.15}
+  - {id: U_3V3P, refs: [U_3V3P, L_3V3P], x: 113, y: 73, size_x: 8, size_y: 6, w_typ: 0.21, w_sust_std: 0.22, w_sust_full: 0.39, w_peak: 0.59}
+  - {id: U_5V, refs: [U_5V, L_5V], x: 94, y: 54, size_x: 12, size_y: 12, w_typ: 0.60, w_sust_std: 1.05, w_sust_full: 1.24, w_peak: 1.76}
+  - {id: U_5VP, refs: [U_5VP, L_5VP], x: 120, y: 52, size_x: 12, size_y: 12, w_typ: 0.01, w_sust_std: 0.59, w_sust_full: 0.59, w_peak: 0.83}
+  - {id: U_3V3M, refs: [U_3V3M, L_3V3M], x: 121, y: 68, size_x: 12, size_y: 12, w_typ: 0.04, w_sust_std: 0.00, w_sust_full: 0.34, w_peak: 0.41, variant: FULL}
+  - {id: U_12V, refs: [U_12V, L_12V], x: 94, y: 70, size_x: 12, size_y: 12, w_typ: 0.00, w_sust_std: 0.07, w_sust_full: 0.07, w_peak: 2.68}
+  - {id: U_24V, refs: [U_24V, L_24V], x: 106, y: 52, size_x: 12, size_y: 12, w_typ: 0.22, w_sust_std: 1.49, w_sust_full: 1.49, w_peak: 1.49}
+  - {id: U_IN, refs: [U_IN, U_HSC, Q_IN1, Q_IN2, R_SNS], x: 106, y: 72, size_x: 8, size_y: 8, w_typ: 0.01, w_sust_std: 0.21, w_sust_full: 0.27, w_peak: 1.07}
+keepouts:
+  - {name: "Mains zone (mains copper only)", side: both, shape: rect, x1: 2.5, y1: 0.0, x2: 80.0, y2: 40.0, members: [J_MAINS, J_CT, J_K1, J_K2, U_ADE, Y_ADE, H4], straddle: [U_ISOM1, U_ISOM2, K1, K2]}
+  - {name: "Reinforced band, vertical leg (no copper, all layers)", side: both, shape: rect, x1: 80.0, y1: 0.0, x2: 88.0, y2: 48.0, straddle: [U_ISOM1, U_ISOM2], note: "the slot segments lie inside"}
+  - {name: "Reinforced band, horizontal leg (no copper, all layers)", side: both, shape: rect, x1: 0.0, y1: 40.0, x2: 88.0, y2: 48.0, straddle: [K1, K2]}
+  - {name: "Isolated comms field side (GND_ISO1-4 only)", side: both, shape: rect, x1: 100.0, y1: 0.0, x2: 154.0, y2: 20.0, members: [J_CAN, J_485], straddle: [U_CAN1, U_CAN2, U_485_1, U_485_2], creepage: 2.0}
+  - {name: "CP quiet zone (CP generator and coupling; no switchers, no clocks)", side: both, shape: rect, x1: 2.5, y1: 59.5, x2: 33.5, y2: 78.0, members: [U_CP, U_PM15, T_PLC], excluded: [L_5V, L_12V, L_24V, L_5VP, L_3V3M, U_FT, U_HUB4, U_HUB2, U_PLC]}
+  - {name: "SoC heatsink shadow (parts <= 1.0 mm only)", side: top, shape: rect, x1: 140.0, y1: 30.0, x2: 160.0, y2: 50.0, members: [U_SOC]}

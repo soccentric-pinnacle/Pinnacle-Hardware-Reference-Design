@@ -1,0 +1,23 @@
+(version 1)
+# Pinnacle rev-A custom design rules (EE section 11.3).
+# Mains-to-SELV reinforced isolation: 8.0 mm all layers, 4.0 mm between
+# MAINS_L1/L2/L3/N phases and 0.5 mm between CT inputs.  The isolated comms
+# field side keeps 2.0 mm to SELV logic.  Unused pads are excluded.
+(rule "mains_selv_barrier"
+  (constraint clearance (min 8.0mm))
+  (condition "A.NetClass == 'MAINS' && B.NetClass != 'MAINS' && B.NetClass != 'MAINS_CT' && B.NetName != 'unconnected-*'"))
+(rule "mains_ct_selv_barrier"
+  (constraint clearance (min 8.0mm))
+  (condition "A.NetClass == 'MAINS_CT' && B.NetClass != 'MAINS' && B.NetClass != 'MAINS_CT' && B.NetName != 'unconnected-*'"))
+(rule "mains_phase_barrier"
+  (constraint clearance (min 4.0mm))
+  (condition "(A.NetName == 'MAINS_L1' || A.NetName == 'MAINS_L2' || A.NetName == 'MAINS_L3' || A.NetName == 'MAINS_N') && (B.NetName == 'MAINS_L1' || B.NetName == 'MAINS_L2' || B.NetName == 'MAINS_L3' || B.NetName == 'MAINS_N') && A.NetName != B.NetName"))
+(rule "mains_ct_phase_barrier"
+  (constraint clearance (min 4.0mm))
+  (condition "(A.NetClass == 'MAINS_CT' && (B.NetName == 'MAINS_L1' || B.NetName == 'MAINS_L2' || B.NetName == 'MAINS_L3' || B.NetName == 'MAINS_N')) || (B.NetClass == 'MAINS_CT' && (A.NetName == 'MAINS_L1' || A.NetName == 'MAINS_L2' || A.NetName == 'MAINS_L3' || A.NetName == 'MAINS_N'))"))
+(rule "mains_ct_clearance"
+  (constraint clearance (min 0.5mm))
+  (condition "A.NetClass == 'MAINS_CT' && B.NetClass == 'MAINS_CT' && A.NetName != B.NetName"))
+(rule "iso_field_barrier"
+  (constraint clearance (min 2.0mm))
+  (condition "A.NetClass == 'ISO_FIELD' && B.NetClass != 'ISO_FIELD' && B.NetClass != 'MAINS' && B.NetClass != 'MAINS_CT' && B.NetName != 'unconnected-*'"))

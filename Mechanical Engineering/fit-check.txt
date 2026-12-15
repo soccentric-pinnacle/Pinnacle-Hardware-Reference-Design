@@ -1,0 +1,21 @@
+Pinnacle rev-A enclosure - 11-point geometric fit check
+model: /work/build/enclosure/Pinnacle-enclosure.FCStd
+params: /work/enclosure/params.csv
+PCB STEP: /work/build/3d/Pinnacle.step
+PCB SHA256: fc28a66b6d7cd183f3f516755049050c51cc5bfc6168081cba474c5f24338de1
+envelope: 210.0 x 106.0 x 37.0 mm (X x Y x Z)
+NOT VERIFIED connectors: 0
+
+CHECK 1: PASS no interference (STD, FULL, plugs mated, shield/card flap closed) -- clean
+CHECK 2: PASS params derived values equal YAML (depth_main 37.0, pipe_len 26.9, guide_gap>0, rib_gap>=0.20) -- depth=37.00, pipe=26.90, guide_gap=0.125, rib_gap=0.200..0.325
+CHECK 3: PASS board in guide slots; on H1-H4; ribs through slots >=0.20/side; cover rib clears bridge parts 0.5 mm -- board Z 6.00..7.53, slot 5.80..7.80, rib gap 0.25,0.25,0.25,0.25 mm, cover clear 0.50 mm
+CHECK 4: PASS creepage/clearance: air >= 5.5 mm, surface path >= 8.0 mm -- air 20.05 mm, surface path 38.2 mm, band 8.0 mm
+CHECK 5: PASS every opening sized per rule; webs >= 1.5 mm; plugs insert/pull along facing -- min web 1.50 mm, openings verified 33/33
+CHECK 6: PASS light pipes seated on LEDs +/-0.1 mm, tip flush with cover +/-0.2 mm -- length 26.9 mm, 5 LEDs verified
+CHECK 7: PASS tamper SW_TAMP closed with 1.0 mm preload home, open when cover lifted 1.0 mm -- switch top 14.60, finger 14.60, lifted 15.60
+CHECK 8: PASS SD/SIM insertion: latch travel 2.0 mm, recess 1.7 mm behind CardFlap -- SD slot 12.0 mm, SIM slot 9.8 mm, flap 38 mm
+CHECK 9: PASS outer width 210 +/-0.2 mm; DIN TS35 EN 60715; PE spring touches H1 pad and rail -- width 210.00 mm, H1 net GND_PE, TS35 EN 60715, rail centre at Y = 50
+CHECK 10: PASS fit checks use the real KiCad-exported PCB STEP (no placeholder) -- Pinnacle.step 1814180 bytes, 505 solids
+CHECK 11: PASS every connector/opening verified in 3D, 0 NOT VERIFIED -- terminals 14, front 9, cards 2, LEDs 5, antennas 3; NOT VERIFIED: 0
+
+RESULT: 11/11 checks passed

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<text x="8" y="14" font-family="Arial" font-size="3.2">PINNACLE REV-A ENCLOSURE DRAWING - plunger-rec (PlungerREC)</text>
+<text x="8" y="20" font-family="Arial" font-size="3.2">MATERIAL / PROCESS: PC natural, injection moulded</text>
+<text x="8" y="26" font-family="Arial" font-size="3.2">Dia 4.0 x 24.4 plunger in dia 4.6 cover hole, radial gap 0.30</text>
+<text x="8" y="32" font-family="Arial" font-size="3.2">Travel >= switch travel + 0.2 mm; actuates SW_REC at (188, 22)</text>
+<text x="8" y="38" font-family="Arial" font-size="3.2">General tolerance ISO 2768-mK; edge break 0.2-0.5 mm; deburr all edges</text>
+<text x="8" y="44" font-family="Arial" font-size="3.2">Draft 1 deg on all moulded walls; wall 2.0 mm (2.5 mm at mains windows, 1.2 mm at card slots)</text>
+<text x="8" y="50" font-family="Arial" font-size="3.2">Material PC UL94 V-0, CTI >= 600 V (PLC 0), RTI >= 115 C electrical, GWIT >= 775 C</text>
+<text x="8" y="56" font-family="Arial" font-size="3.2">RoHS 3 / REACH compliant; certificate of conformance required; contact <<CONTACT>></text>
+<text x="8" y="62" font-family="Arial" font-size="3.2">Housing 210.0 x 106.0 x 37.0 mm (X x Y x Z); depth_main 37.0 mm</text>
+<text x="8" y="68" font-family="Arial" font-size="3.2">PCB 202 x 100 x 1.6 +/-0.10; PCB bottom Z_enc 6.0; PCB top Z_enc 7.6</text>
+<text x="8" y="74" font-family="Arial" font-size="3.2">Cover inner Z_enc 32.0; outer 34.5</text>
+<text x="8" y="80" font-family="Arial" font-size="3.2">Guide slot: width 2.0 +0.05/0, depth 1.25, board captured 1.0 mm per side</text>
+<text x="8" y="86" font-family="Arial" font-size="3.2">Barrier rib: thickness 1.50 +/-0.05, top Z_enc 17.6, groove 1.1 wide x 3.0 deep</text>
+<text x="8" y="92" font-family="Arial" font-size="3.2">Mains barrier clearances: creepage >= 8.0 mm, clearance >= 5.5 mm</text>
+<text x="8" y="98" font-family="Arial" font-size="3.2">IP20; operating -30...+50 C (FULL above +45 C capped at 16.0 W); storage -40...+85 C</text>
+<text x="8" y="104" font-family="Arial" font-size="3.2">ALL DIMENSIONS IN mm. 1:1 scale. First-article CMM report required.</text>
+</svg>
