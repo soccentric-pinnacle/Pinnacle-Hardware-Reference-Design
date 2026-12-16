@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "935c8619-ce91-439c-a4f8-ceeaaa41f0da")
+		(uuid "5b894c25-0725-479d-befc-20ea7e28959e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "LED-0603"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "f2ef269a-87c7-4d8f-a5df-75adb228da16")
+		(uuid "a3c07639-6422-4940-88a6-a9955657f7ad")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1ec10fb5-ef24-4358-a795-48fd463827da")
+		(uuid "2898382d-2898-4211-b78e-cc929d28203b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1128235c-0ed6-406c-b2b2-769257bde0a8")
+		(uuid "6c95783f-0586-4094-95f7-62976171c33a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "cceceaad-15bb-4213-9595-28c862d33f0d")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/LED-0603.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/LED-0603.step"
 		(offset
 			(xyz 0 0 0)
 		)

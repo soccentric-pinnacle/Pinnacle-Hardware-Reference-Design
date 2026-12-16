@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "fabcbb9a-e722-4ca7-96d4-113641af54b3")
+		(uuid "b22b4123-d6bf-4ff4-b429-a364a7ee3be0")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "TSSOP-14_5x6"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "9eb6838c-780b-4918-a356-77c39641438f")
+		(uuid "89f12a14-ad90-40a7-b318-4b66a15e0b7d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a2aa4130-4a20-4459-a7b7-1633894a6c37")
+		(uuid "704b50c5-8fd5-40e8-ba53-a1fc333f9df2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "dc30178b-07d7-44da-948d-696cda6094a5")
+		(uuid "b6d8a7e3-5925-4179-8fe4-d2bf0afb2478")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -168,7 +168,7 @@
 		(uuid "fd38cf0f-1f1d-44c0-a77d-224c649e2b40")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/TSSOP-14_5x6.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/TSSOP-14_5x6.step"
 		(offset
 			(xyz 0 0 0)
 		)

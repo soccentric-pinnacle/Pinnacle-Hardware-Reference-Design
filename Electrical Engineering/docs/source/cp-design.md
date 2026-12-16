@@ -1,5 +1,0 @@
-# Pinnacle rev-A Control Pilot / Proximity Pilot Design
-Generator: Murata MEJ1D0515SC +/-15 V isolated 1 W module (U_PM15), TPS7A4901 +12.00 V LDO and TPS7A3001 -12.00 V LDO (0.1% dividers), ADG1419 +/-15 V SPDT switch driven by M33 TPM PWM CP_PWM, OPA2991 output buffer, R_CP 1.000 kOhm 0.5 W 1206 and SMAJ15CA TVS to PE (GND_PE). Target open-circuit +/-12.00 V +/-0.20 V against IEC 61851-1 +/-0.6 V.
-Measurement: R_CPM1 200k from CP_OUT, R_CPM2 24.9k to VDD_ANA_1P8 (1.8 V), R_CPM3 28.7k to GND -> Vadc = 0.0625*Vcp + 0.90*VREF; +12 V -> 1.65 V, +9 V -> 1.46 V, +6 V -> 1.27 V, +3 V -> 1.09 V, 0 V -> 0.90 V, -12 V -> 0.15 V. TLV9062 buffer -> ADC_CP; ratiometric to VDD_ANA_1P8; 10 pF/100 ohm filter; M33 samples PWM plateaus.
-PP: 330 ohm pull-up to VDD_ANA_1P8, 10k/10nF filter -> TLV9062 buffer -> ADC_PP; IEC 61851-1 Annex B resistor codes 13/20/32/63 A.
-PLC (FULL): IS32CG5317 on LPSPI4 + T_PLC coupling transformer + 100 nF coupling capacitors to CP_OUT/GND_PE, 50 ohm/ISO 15118-3 reference.

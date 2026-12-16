@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "bfa9f467-3162-42d1-ae65-2dab97c9a4c9")
+		(uuid "8d2032da-a81a-483d-86de-6ee7d0d60ad3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "TestPoint_Pad_D1.0mm"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "5a04a1ba-fc50-4e7f-b6e8-eb8c624a3fac")
+		(uuid "ce15a645-d3b3-44e9-948c-3286a9e1c536")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d593106a-81d3-4700-bb0d-e4ca71881597")
+		(uuid "d0d2c246-3f9b-41b6-ae50-ec9733dec5cd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fa8225df-46fc-4531-88e6-3570a38e7060")
+		(uuid "bdfc97ab-3f1f-47ef-89e4-ddd22fdf2f70")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -76,7 +76,7 @@
 		(uuid "658f0512-9d71-48cb-82c8-fb2ac110f384")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/TestPoint_Pad_D1.0mm.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/TestPoint_Pad_D1.0mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

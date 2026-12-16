@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "a8a9be63-2a26-43e7-943d-56409662e6c2")
+		(uuid "d89eb17f-ce8d-48a1-8ca9-c47449dfc5da")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "XTAL-4_3.2x2.5"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "b905efde-83d4-4a9b-ae93-816f270da951")
+		(uuid "d6118a25-c2e8-4d7f-b572-cfe6426b816e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "27878608-1253-4bb9-9e84-68125e2bd91f")
+		(uuid "847bd153-6834-4805-b53d-8390e689d6af")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1bf44bf8-668c-423f-919a-3e70c79633f0")
+		(uuid "f0a0fb7d-9d88-4a11-9d7b-9d0191941ea2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -98,7 +98,7 @@
 		(uuid "cbe13db0-735a-4c03-978e-c1ac800ea344")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/XTAL-4_3.2x2.5.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/XTAL-4_3.2x2.5.step"
 		(offset
 			(xyz 0 0 0)
 		)

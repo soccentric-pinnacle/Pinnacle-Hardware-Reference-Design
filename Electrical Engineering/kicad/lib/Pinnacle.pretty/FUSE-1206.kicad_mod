@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "907f1a6b-5f42-4475-8ac6-199a92a2131e")
+		(uuid "040d3425-12c0-40bc-9509-3655459e3d69")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "FUSE-1206"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "b8285741-9fad-4e15-bcac-b077bd3d94e3")
+		(uuid "d4044491-53d5-4cd5-b171-23e7f802b109")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "45530487-c624-4ceb-8fad-28c557a321ef")
+		(uuid "d593d7bf-4674-4a24-8f27-0d7285e66a41")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7c4712ae-b7ba-46fc-a4bc-b43338f09fa0")
+		(uuid "1fa0a124-66ae-46ff-bd49-5e990a4d7027")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "694ecd0f-a829-4337-bb56-6f66f7d8ea6d")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/FUSE-1206.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/FUSE-1206.step"
 		(offset
 			(xyz 0 0 0)
 		)

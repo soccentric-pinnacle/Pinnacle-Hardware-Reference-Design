@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "93f7f4a6-1089-4653-b67d-f37831ddc097")
+		(uuid "235eaaeb-246e-4eee-a2a5-f4561d6d8cc7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_MMCX"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "09451a5f-d70f-45e3-85ba-c96cc7f7ca6a")
+		(uuid "f0f8d3e1-8226-4bca-aed0-4ad40a5f5d5c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4172631a-82fc-4f89-9a0b-823036d329be")
+		(uuid "53969f40-0ac5-49f5-a528-1a587e84e1aa")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "be13c187-330f-4c1f-86f1-00bcabd1754d")
+		(uuid "102f678d-949f-4ca2-8a68-755c5bf46e90")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -86,7 +86,7 @@
 		(uuid "fb26436c-afd0-4b0d-af1c-dc6710c19944")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_MMCX.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_MMCX.step"
 		(offset
 			(xyz 0 0 0)
 		)

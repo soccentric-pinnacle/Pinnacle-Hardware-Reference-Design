@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "385d7925-99d8-4bf8-a14e-e8a231bb2880")
+		(uuid "d6406ce4-40df-4f99-96d7-9c59d4e9b552")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "LGA-48_10x8"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "a4773e0e-e7a5-4092-9e60-680730dde579")
+		(uuid "0c9d045a-3f29-4d05-baba-91dd9e46b979")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d98747b8-8c8b-412d-9854-f1b45b446596")
+		(uuid "9a60de2f-9d4b-4150-bab4-9d765e293a05")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "03420349-f7f1-42ad-b122-107cc4026a95")
+		(uuid "40565c1e-a03e-4f2b-8162-687431431ce6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -358,7 +358,7 @@
 		(uuid "a42d84e7-2aa6-42dd-8559-ded5d40a2f8a")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/LGA-48_10x8.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/LGA-48_10x8.step"
 		(offset
 			(xyz 0 0 0)
 		)

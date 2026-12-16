@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "8dc8cd1c-22d6-4bff-b7f8-955878f5e6ee")
+		(uuid "d9919741-3dd7-4bed-af85-1869076d30cb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "BGA-306_14x14"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "3bf7d098-4284-4a4e-8347-f57eb8d8e6ce")
+		(uuid "f613674d-2eb0-49b0-b4b4-9d02200dea14")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "275f290c-ba7f-4f00-8cdb-6d4d62b3ed72")
+		(uuid "03b0603b-01eb-4f59-882c-6df36d5997db")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f1207f82-2697-4060-a3a8-2376d69dffa6")
+		(uuid "cc76c04a-cb33-4a56-b375-802a42cbeada")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1906,7 +1906,7 @@
 		(uuid "0d43534c-1b61-425a-b3b4-4bbdbfd62755")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/BGA-306_14x14.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/BGA-306_14x14.step"
 		(offset
 			(xyz 0 0 0)
 		)

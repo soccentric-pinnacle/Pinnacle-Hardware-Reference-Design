@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "0f40bf6a-9124-4916-a2ef-df2c2d6a706c")
+		(uuid "45cb0b9e-a2fa-4f57-a8cf-e62661ab48d3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "IND-4x4"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "80fe8aba-68e5-4e12-b73e-f67bfe8ac8ed")
+		(uuid "ce069c01-ea87-4a59-8c68-ef3204b7955f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c7f73779-62f5-4428-a51a-b09326236770")
+		(uuid "bde37a58-e840-44d2-a0ef-feceac138756")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8abee5aa-8d8e-40ef-8d9f-98e1db47b87f")
+		(uuid "8853b879-8f8a-4b4c-b24d-fa330e76f740")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "00247999-32c3-49d0-ad7e-43dbf6502e61")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/IND-4x4.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/IND-4x4.step"
 		(offset
 			(xyz 0 0 0)
 		)

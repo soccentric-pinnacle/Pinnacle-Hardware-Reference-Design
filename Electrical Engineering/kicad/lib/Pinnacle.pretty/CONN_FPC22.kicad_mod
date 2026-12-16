@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "ea9e746e-fc5f-45db-8ddf-955a23c49a0e")
+		(uuid "2b1e0dd6-b446-4866-a9a8-a025215d037d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_FPC22"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "0aa452d1-5ce5-4175-b4f8-271f2f157b7f")
+		(uuid "b11afa25-5135-4850-a660-265f8d78e8e9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fb9344ae-48ea-437a-8966-b23fc148a098")
+		(uuid "91568e69-dc0e-4e73-a44f-def46c42725b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ad5f6f85-d9e5-45bb-8f39-2be232fe98bd")
+		(uuid "44b4e982-dec2-4d6b-86ec-e181395b6ef8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -224,7 +224,7 @@
 		(uuid "61db2b56-8a74-4780-be3e-8019c4e4f377")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_FPC22.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_FPC22.step"
 		(offset
 			(xyz 0 0 0)
 		)

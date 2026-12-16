@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "1b3f2f75-2f26-42e5-8a34-49b7d457a197")
+		(uuid "7a881fea-76f1-4559-8d88-60e184dc515d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "PTC-1812"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "ad239532-00d4-4bd4-91b2-2fbaa94824e8")
+		(uuid "893ded01-eb6c-4f93-9da4-82dd53fdd6f7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9bb37d86-2f99-467f-a56e-5f0d5d674cfa")
+		(uuid "039e3918-662b-4ad9-a842-446ad9eebf8d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "871bccfa-c993-44e0-be99-0fdafe1dc33e")
+		(uuid "0e0ac3e8-f388-450f-aafc-7d4163db1ea0")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "43d88b83-c6fd-4fa9-9ea6-4efd301573aa")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/PTC-1812.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/PTC-1812.step"
 		(offset
 			(xyz 0 0 0)
 		)

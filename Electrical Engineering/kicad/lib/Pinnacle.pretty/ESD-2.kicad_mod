@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "05db1d61-fa3e-4536-98bc-7c2d3b4e7afe")
+		(uuid "88799b31-05a3-4953-8e8b-2255dc239000")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "ESD-2"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "025c7d82-1fed-442c-bdf7-669e847f89f0")
+		(uuid "e7567ba9-1058-49a0-9cbf-e52b232daa51")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c5168968-d41c-444e-8ec9-1080e014745f")
+		(uuid "d1b86a50-1feb-48b2-b05c-32ad14b74f36")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1167a7a1-4bcc-47a6-a091-487ca37f9759")
+		(uuid "7fbaafe3-532a-4810-b7a6-c072a847f2d6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "4ca5e39f-463e-4338-bd6c-2237e5b35f02")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/ESD-2.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/ESD-2.step"
 		(offset
 			(xyz 0 0 0)
 		)

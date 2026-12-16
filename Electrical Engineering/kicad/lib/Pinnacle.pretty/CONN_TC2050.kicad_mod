@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "c6304310-4b3f-449f-b98c-7d2fe31a4d5c")
+		(uuid "aded7508-652d-4ef4-9df7-6095319cd40f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_TC2050"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "ee938133-e14e-4755-b8ea-bec1eed80b56")
+		(uuid "51b3415b-cc9f-45d0-a56a-ee042db1c53f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "be13cce7-bec9-407c-b88f-8a6e6445358e")
+		(uuid "af8cf1c4-cdc4-4585-b123-8ffbc9884b59")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d2a65ea0-6b2d-4c33-bfe0-9fb4f688f47a")
+		(uuid "e629cfc3-ec0d-4004-a244-d5f702e470ee")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -140,7 +140,7 @@
 		(uuid "d7268e0a-871b-4f86-9dc9-e8b359fe85e3")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_TC2050.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_TC2050.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "42ff09fb-9c1b-43b6-892c-6f4936c0f641")
+		(uuid "78d79af2-f600-475b-919b-6ebaa7e1278c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "LFCSP-40_6x6"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "5e7c6b7a-b6fd-4e3c-8f69-858d25b23deb")
+		(uuid "21ea3296-aab8-44cb-89b2-be990fd4465c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "54d5def4-37ff-4680-94fe-ec40f04e6226")
+		(uuid "0666fb31-40b2-46dc-8398-96d6e2b4ad5b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4de3ef4b-34a1-4ca8-a9d1-697236bb8303")
+		(uuid "2199f72d-cd7f-44c2-ad5c-78551d16744d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -350,7 +350,7 @@
 		(uuid "2f53fe87-9ce7-436b-826a-0137aad5efad")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/LFCSP-40_6x6.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/LFCSP-40_6x6.step"
 		(offset
 			(xyz 0 0 0)
 		)

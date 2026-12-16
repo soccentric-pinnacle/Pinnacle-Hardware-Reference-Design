@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "b9c978a0-c5a6-4787-a4d8-489900734205")
+		(uuid "6173e76b-a3d0-4cbe-9df2-4bf91ee561a0")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SOIC-8"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "f37d79a8-6cab-4b7a-b74b-c2d5e8a986b1")
+		(uuid "d539cf8b-f5dd-40e6-8d6d-2ac9a14fc8f1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d76af70d-f3d9-4bcc-9b3e-c92ec7d2c6fd")
+		(uuid "282cd992-3f60-4e05-a001-5711f2911683")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "15c64516-2b12-43ef-ab4c-55b7d8d1ac6e")
+		(uuid "10b1875e-a7cb-4ceb-973a-7db2c13b6468")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -126,7 +126,7 @@
 		(uuid "615b0839-88ef-45a9-99ce-526db40cb18c")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/SOIC-8.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/SOIC-8.step"
 		(offset
 			(xyz 0 0 0)
 		)

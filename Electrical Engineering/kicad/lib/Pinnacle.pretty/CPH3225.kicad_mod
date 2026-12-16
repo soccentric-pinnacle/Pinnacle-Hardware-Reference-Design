@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "e9c50719-2052-41cc-b7a8-1d2e403f9aa0")
+		(uuid "2fdfeaa4-6a5c-43c5-af44-ee105537cf7d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CPH3225"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "6e5b3bd2-2842-4523-9cac-4beab1fa79ac")
+		(uuid "ff1dce74-57c9-4213-b859-1cb50348fb8d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "16829fc0-7b62-4580-868b-71b1f5a15431")
+		(uuid "65f8bf1a-c7eb-47af-9c39-858ac7e89b36")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "eaa36ff6-c815-4939-a867-1545d3f59af5")
+		(uuid "670869d8-14f6-4e07-ba12-e232d1ee5637")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "9f387765-895f-4aa1-b18f-aebd18312afa")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CPH3225.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CPH3225.step"
 		(offset
 			(xyz 0 0 0)
 		)

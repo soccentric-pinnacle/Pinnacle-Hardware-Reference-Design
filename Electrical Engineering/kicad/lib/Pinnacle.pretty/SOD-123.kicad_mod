@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "bed79d4a-bc8c-4dcd-8d65-4b0d87e7bafc")
+		(uuid "e3573704-b6b7-496f-a510-bb2a3371fca5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SOD-123"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "0df4562b-f88f-4547-8366-5d90963de1af")
+		(uuid "832714d3-1c3f-47f8-abe1-5d6fe0fc0ff5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2857165d-99e5-4bbc-8581-769efd5d8bcf")
+		(uuid "2c07d831-5b0a-45b9-b7f6-b5141acb609a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b7c98b3b-8f5f-410f-9eab-34cacedc7d50")
+		(uuid "8237f2e0-fd15-4c4f-b165-c5fbc8ac0493")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "33f27eae-a711-43a8-a2ea-507780c7ed4c")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/SOD-123.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/SOD-123.step"
 		(offset
 			(xyz 0 0 0)
 		)

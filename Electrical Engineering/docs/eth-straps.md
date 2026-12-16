@@ -1,2 +1,0 @@
-# Pinnacle rev-A Ethernet PHY Straps
-DP83867IR strap resistors set PHY address 0 (U_PHY1, ETH1 TSN) and 1 (U_PHY2, ETH2), RGMII TX/RX delay and 1000BASE-T auto-negotiation. Bootstrap pins are sampled at RESET_N release; R_PHY1RST/R_PHY2RST 10k pull-ups and expander P00/P01 reset control. MDIO bus shared with ENET_QOS MDC/MDIO; R_MDIO/R_MDC 2.2k pull-ups to +3V3_PER. Magnetics integrated in vertical WE-RJ45 magjacks; MDI nets PHYx_MDI0P..3N routed as 100 ohm differential pairs. Verify final strap table against TI DP83867 datasheet strap table at CM review.

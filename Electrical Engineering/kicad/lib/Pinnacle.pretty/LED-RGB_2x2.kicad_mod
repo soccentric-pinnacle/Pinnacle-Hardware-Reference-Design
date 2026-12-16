@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "e96be04c-e2f2-40aa-b973-64f5a28861ff")
+		(uuid "46b6e8f4-5cb1-4d32-81f2-77a0d3fc3cbe")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "LED-RGB_2x2"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "8cb1b6b2-f375-4847-8545-71d06c612e80")
+		(uuid "f1abfd89-5cc4-45f6-807c-0c2184696197")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5ecbc078-b255-4390-a1a5-90b7e028be2d")
+		(uuid "93dc17b2-1514-43e7-a943-b873c25f056c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b0fb1bbf-15bf-4ddb-b746-b3ae78ceb0d1")
+		(uuid "95cb1a1e-fb37-4883-b6e7-5077411e6706")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -98,7 +98,7 @@
 		(uuid "71ad616d-c067-4d02-a1d3-c38c41976a9d")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/LED-RGB_2x2.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/LED-RGB_2x2.step"
 		(offset
 			(xyz 0 0 0)
 		)

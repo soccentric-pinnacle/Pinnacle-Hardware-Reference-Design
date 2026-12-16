@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "4d1fa724-4568-4878-8a91-52331007816f")
+		(uuid "d75fd6ca-09e0-49f9-a53e-279a8b7237f0")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_TERM8"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "a3c80f71-4a39-4a0e-ba09-620faea50ba7")
+		(uuid "582e403a-85f5-462b-bb6c-3dac0518b556")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "255c1a0b-1f36-4c1e-b93e-cd0645d6d419")
+		(uuid "b2a58d25-4678-48ea-a81f-c2b881bfca89")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0f6efcbe-0710-4bc1-bc58-f211a0fe03bc")
+		(uuid "bc8707ee-bd9d-453f-bbff-9c8160735597")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -134,7 +134,7 @@
 		(uuid "deb70a2a-a56c-434b-9002-4fb652338cf2")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_TERM8.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_TERM8.step"
 		(offset
 			(xyz 0 0 0)
 		)

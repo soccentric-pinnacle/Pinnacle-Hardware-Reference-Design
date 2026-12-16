@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "1994585d-6589-4f35-ac3f-2e9070d03e16")
+		(uuid "aabdda7b-d2fb-458a-bad1-46e35eaf3957")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_SWTAMP"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "c91557ff-5d5a-45fd-92c9-8e0563ec4b14")
+		(uuid "965a74b7-a1a4-469d-b409-a7eb0278b18b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ee9f2a37-afb1-4739-8514-01c249018f50")
+		(uuid "7dee6cc9-9e63-4a6d-b33c-5d02955e231a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fa49eed3-94a7-45f0-bca9-e3787f11e59b")
+		(uuid "05dd55cd-7a28-42e5-a0e9-e336019be478")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -94,7 +94,7 @@
 		(uuid "2505b3f8-3554-4d38-b95d-960e2d2b7587")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_SWTAMP.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_SWTAMP.step"
 		(offset
 			(xyz 0 0 0)
 		)

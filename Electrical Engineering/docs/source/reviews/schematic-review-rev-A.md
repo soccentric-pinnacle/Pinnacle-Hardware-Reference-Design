@@ -1,2 +1,0 @@
-# Pinnacle rev-A Schematic Review
-Reviewed 13 sheets generated from hardware/design.py: Power_In, PMIC, SoC_Power_Boot_Debug, LPDDR4X, Storage, Ethernet, USB_Service, Display_Camera_Audio, EV_Control, Field_IO, Mains_Meter, Relays, Comms_Wireless. ERC 0 errors. All YAML refs present; real MPNs; pinout database cross-check passes; mains barrier bridge parts and interlock chain reviewed. Open items: verify ⚠ connector/terminal drawings and final i.MX 93 pad ALT macros at CM review (docs/issues.md).

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "a9884c67-8eac-410c-b446-4ca0208be0f2")
+		(uuid "06eb33f7-e7c1-449c-a990-10d75c385850")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SIP-7_19.5x6"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "68c8e589-dcdb-4a80-be35-e344d46a511a")
+		(uuid "a22e2553-f400-4cb2-98a0-dcd3b0991438")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c6a5dedc-833a-494b-b764-9faff0be7e9b")
+		(uuid "ca6ed78b-b894-4ed2-af53-98635b8cb348")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "dfd0e697-773f-4cd9-8f6d-c642c67dd06c")
+		(uuid "c7d197bb-d141-4187-9a04-90468942d4b6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -119,7 +119,7 @@
 		(uuid "8a23f39a-b6b1-426f-a7d2-89a328813d18")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/SIP-7_19.5x6.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/SIP-7_19.5x6.step"
 		(offset
 			(xyz 0 0 0)
 		)

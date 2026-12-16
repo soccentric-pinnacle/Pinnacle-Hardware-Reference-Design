@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "16558ed6-0853-41e6-b09b-e5bb88dae96d")
+		(uuid "92a15273-8db1-460f-a429-d4c499d7484d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "MFF2"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "ccf348d1-3c76-44bf-9291-940e20634099")
+		(uuid "22c8b5aa-859b-4c98-aaf7-575a41c37cdb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b296dfbe-f00f-44d9-9f5c-d8d061d5c457")
+		(uuid "7598a09e-ba6d-40ee-8aea-47acd39b0b13")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d9014780-4803-4599-8a67-3bae90468ac6")
+		(uuid "61f5bd54-bb6d-4ea4-ab9f-02abe3ca0c96")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -126,7 +126,7 @@
 		(uuid "16ff2056-7903-4a0d-807c-c1382bef6e7f")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/MFF2.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/MFF2.step"
 		(offset
 			(xyz 0 0 0)
 		)

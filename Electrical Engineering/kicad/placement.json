@@ -354,7 +354,7 @@
  {
   "ref": "U38",
   "alias": "U_PLC",
-  "x": 38.8,
+  "x": 38.4,
   "y": 72.0,
   "rot": 0,
   "side": "top"
@@ -491,7 +491,7 @@
   "ref": "U48",
   "alias": "U_ISOM1",
   "x": 84.0,
-  "y": 22.5,
+  "y": 22.2,
   "rot": 180,
   "side": "top"
  },
@@ -522,7 +522,7 @@
  {
   "ref": "U53",
   "alias": "U_CAN1",
-  "x": 107.0,
+  "x": 106.7,
   "y": 20.0,
   "rot": 0,
   "side": "top"
@@ -1226,7 +1226,7 @@
  {
   "ref": "X2",
   "alias": "GDT_C1",
-  "x": 109.895,
+  "x": 109.645,
   "y": 12.545,
   "rot": 0,
   "side": "bottom"
@@ -1386,7 +1386,7 @@
  {
   "ref": "D36",
   "alias": "D_C1",
-  "x": 109.895,
+  "x": 109.645,
   "y": 9.895,
   "rot": 0,
   "side": "bottom"
@@ -1490,7 +1490,7 @@
  {
   "ref": "C93",
   "alias": "C_ISO1",
-  "x": 107.025,
+  "x": 106.775,
   "y": 19.025,
   "rot": 0,
   "side": "bottom"
@@ -1498,7 +1498,7 @@
  {
   "ref": "R146",
   "alias": "R_CAN1T",
-  "x": 106.775,
+  "x": 112.775,
   "y": 11.775,
   "rot": 90,
   "side": "bottom"
@@ -3577,6 +3577,30 @@
  },
  {
   "ref": "R160",
+  "alias": "R_I3C1A",
+  "x": 126.225,
+  "y": 38.015,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "R161",
+  "alias": "R_I3C1B",
+  "x": 126.225,
+  "y": 39.515,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "R162",
+  "alias": "R_LOCKNF",
+  "x": 159.225,
+  "y": 34.515,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "R163",
   "alias": "R_LEDPWR",
   "x": 145.725,
   "y": 96.765,
@@ -3584,7 +3608,7 @@
   "side": "bottom"
  },
  {
-  "ref": "R161",
+  "ref": "R164",
   "alias": "R_LEDSYS",
   "x": 150.725,
   "y": 67.515,
@@ -3592,7 +3616,7 @@
   "side": "bottom"
  },
  {
-  "ref": "R162",
+  "ref": "R165",
   "alias": "R_LEDR",
   "x": 150.225,
   "y": 78.765,
@@ -3600,7 +3624,7 @@
   "side": "bottom"
  },
  {
-  "ref": "R163",
+  "ref": "R166",
   "alias": "R_LEDG",
   "x": 150.725,
   "y": 77.265,
@@ -3608,7 +3632,7 @@
   "side": "bottom"
  },
  {
-  "ref": "R164",
+  "ref": "R167",
   "alias": "R_LEDB",
   "x": 150.225,
   "y": 80.265,
@@ -3616,7 +3640,7 @@
   "side": "bottom"
  },
  {
-  "ref": "R165",
+  "ref": "R168",
   "alias": "R_LEDLTE",
   "x": 163.975,
   "y": 96.765,
@@ -3624,7 +3648,7 @@
   "side": "bottom"
  },
  {
-  "ref": "R166",
+  "ref": "R169",
   "alias": "R_LEDMTR",
   "x": 109.975,
   "y": 34.015,
@@ -3632,7 +3656,7 @@
   "side": "bottom"
  },
  {
-  "ref": "R167",
+  "ref": "R170",
   "alias": "R_FE",
   "x": 159.525,
   "y": 26.025,
@@ -3646,6 +3670,262 @@
   "y": 28.995,
   "rot": 0,
   "side": "top"
+ },
+ {
+  "ref": "C99",
+  "alias": "C_DC_SIMSW",
+  "x": 113.955,
+  "y": 30.005,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C100",
+  "alias": "C_DC_WIFI",
+  "x": 197.705,
+  "y": 31.755,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C101",
+  "alias": "C_DC_FB",
+  "x": 83.955,
+  "y": 85.005,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C102",
+  "alias": "C_DC_DI1",
+  "x": 91.955,
+  "y": 85.005,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C103",
+  "alias": "C_DC_DI2",
+  "x": 91.955,
+  "y": 79.005,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C104",
+  "alias": "C_DC_RLY",
+  "x": 141.505,
+  "y": 27.955,
+  "rot": 90,
+  "side": "bottom"
+ },
+ {
+  "ref": "C105",
+  "alias": "C_DC_RLY2",
+  "x": 137.205,
+  "y": 35.505,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C106",
+  "alias": "C_DC_RLY3",
+  "x": 156.205,
+  "y": 28.755,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C107",
+  "alias": "C_DC_PT1",
+  "x": 49.955,
+  "y": 84.005,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C108",
+  "alias": "C_DC_PT2",
+  "x": 56.955,
+  "y": 84.005,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C109",
+  "alias": "C_DC_PLC",
+  "x": 38.455,
+  "y": 72.005,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C110",
+  "alias": "C_DC_TMP",
+  "x": 99.205,
+  "y": 29.505,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C111",
+  "alias": "C_DC_TPM",
+  "x": 159.955,
+  "y": 51.005,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C112",
+  "alias": "C_DC_RTC",
+  "x": 108.205,
+  "y": 30.005,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C113",
+  "alias": "C_DC_FTBUF1",
+  "x": 168.205,
+  "y": 48.755,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C114",
+  "alias": "C_DC_FTBUF2",
+  "x": 163.705,
+  "y": 55.755,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C115",
+  "alias": "C_DC_EEP1",
+  "x": 146.705,
+  "y": 51.755,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C116",
+  "alias": "C_DC_JLS",
+  "x": 137.455,
+  "y": 28.255,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C117",
+  "alias": "C_DC_USBMUX",
+  "x": 170.705,
+  "y": 53.505,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C118",
+  "alias": "C_DC_FTEE",
+  "x": 179.705,
+  "y": 59.755,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C119",
+  "alias": "C_DC_SW5A",
+  "x": 157.205,
+  "y": 59.255,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C120",
+  "alias": "C_DC_JLSB",
+  "x": 134.955,
+  "y": 30.505,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C121",
+  "alias": "C_DC_PLCB",
+  "x": 38.455,
+  "y": 70.505,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C122",
+  "alias": "C_DC_ESIM",
+  "x": 64.955,
+  "y": 82.505,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C123",
+  "alias": "C_DC_DO",
+  "x": 125.455,
+  "y": 86.505,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C124",
+  "alias": "C_DC_LOCK",
+  "x": 30.025,
+  "y": 86.745,
+  "rot": 90,
+  "side": "bottom"
+ },
+ {
+  "ref": "C125",
+  "alias": "C_DC_IN",
+  "x": 106.525,
+  "y": 79.025,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C126",
+  "alias": "C_DC_SVCLDO",
+  "x": 192.205,
+  "y": 70.755,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C127",
+  "alias": "C_DC_PM15",
+  "x": 13.955,
+  "y": 73.505,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C128",
+  "alias": "C_DC_PM15B",
+  "x": 13.955,
+  "y": 72.005,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C129",
+  "alias": "C_DC_CP",
+  "x": 7.955,
+  "y": 64.005,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "C130",
+  "alias": "C_DC_CPB",
+  "x": 7.955,
+  "y": 62.505,
+  "rot": 0,
+  "side": "bottom"
  },
  {
   "ref": "TP1",
@@ -3674,112 +3954,112 @@
  {
   "ref": "TP4",
   "alias": "TP_P5V_SYS",
-  "x": 156.445,
-  "y": 28.195,
+  "x": 164.195,
+  "y": 23.195,
   "rot": 0,
   "side": "bottom"
  },
  {
   "ref": "TP5",
   "alias": "TP_P5V_PORT",
-  "x": 164.195,
-  "y": 23.195,
-  "rot": 0,
-  "side": "bottom"
- },
- {
-  "ref": "TP6",
-  "alias": "TP_P3V3_PER",
   "x": 161.945,
   "y": 20.945,
   "rot": 0,
   "side": "bottom"
  },
  {
-  "ref": "TP7",
-  "alias": "TP_P3V3_M2",
+  "ref": "TP6",
+  "alias": "TP_P3V3_PER",
   "x": 154.445,
   "y": 25.945,
   "rot": 0,
   "side": "bottom"
  },
  {
-  "ref": "TP8",
-  "alias": "TP_P3V3_SOC",
+  "ref": "TP7",
+  "alias": "TP_P3V3_M2",
   "x": 159.945,
   "y": 32.195,
   "rot": 0,
   "side": "bottom"
  },
  {
-  "ref": "TP9",
-  "alias": "TP_P12V_ACT",
+  "ref": "TP8",
+  "alias": "TP_P3V3_SOC",
   "x": 159.695,
   "y": 19.695,
   "rot": 0,
   "side": "bottom"
  },
  {
-  "ref": "TP10",
-  "alias": "TP_P24V_FIELD",
+  "ref": "TP9",
+  "alias": "TP_P12V_ACT",
   "x": 164.195,
   "y": 20.945,
   "rot": 0,
   "side": "bottom"
  },
  {
-  "ref": "TP11",
-  "alias": "TP_VDD_SOC",
-  "x": 137.195,
-  "y": 35.195,
-  "rot": 0,
-  "side": "bottom"
- },
- {
-  "ref": "TP12",
-  "alias": "TP_VDDQ_DDR",
+  "ref": "TP10",
+  "alias": "TP_P24V_FIELD",
   "x": 166.945,
   "y": 26.945,
   "rot": 0,
   "side": "bottom"
  },
  {
-  "ref": "TP13",
-  "alias": "TP_VDD2_DDR",
-  "x": 166.445,
-  "y": 23.195,
-  "rot": 0,
-  "side": "bottom"
- },
- {
-  "ref": "TP14",
-  "alias": "TP_P1V8",
-  "x": 166.945,
-  "y": 29.195,
-  "rot": 0,
-  "side": "bottom"
- },
- {
-  "ref": "TP15",
-  "alias": "TP_NVCC_BBSM_1P8",
-  "x": 137.445,
-  "y": 27.945,
-  "rot": 0,
-  "side": "bottom"
- },
- {
-  "ref": "TP16",
-  "alias": "TP_VDD_ANA_0P8",
+  "ref": "TP11",
+  "alias": "TP_VDD_SOC",
   "x": 131.945,
   "y": 37.945,
   "rot": 0,
   "side": "bottom"
  },
  {
+  "ref": "TP12",
+  "alias": "TP_VDDQ_DDR",
+  "x": 166.445,
+  "y": 23.195,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "TP13",
+  "alias": "TP_VDD2_DDR",
+  "x": 166.945,
+  "y": 29.195,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "TP14",
+  "alias": "TP_P1V8",
+  "x": 166.445,
+  "y": 20.945,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "TP15",
+  "alias": "TP_NVCC_BBSM_1P8",
+  "x": 131.445,
+  "y": 34.195,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
+  "ref": "TP16",
+  "alias": "TP_VDD_ANA_0P8",
+  "x": 142.195,
+  "y": 54.195,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
   "ref": "TP17",
   "alias": "TP_NVCC_SD2",
-  "x": 132.945,
-  "y": 32.195,
+  "x": 126.195,
+  "y": 41.445,
   "rot": 0,
   "side": "bottom"
  },
@@ -3787,7 +4067,7 @@
   "ref": "TP18",
   "alias": "TP_VDD_ANA_1P8",
   "x": 142.445,
-  "y": 54.195,
+  "y": 56.445,
   "rot": 0,
   "side": "bottom"
  },
@@ -3826,32 +4106,32 @@
  {
   "ref": "TP23",
   "alias": "TP_POR_B",
-  "x": 159.195,
-  "y": 50.195,
-  "rot": 0,
-  "side": "bottom"
- },
- {
-  "ref": "TP24",
-  "alias": "TP_ONOFF",
   "x": 149.445,
   "y": 52.195,
   "rot": 0,
   "side": "bottom"
  },
  {
-  "ref": "TP25",
-  "alias": "TP_BOOT_MODE0",
+  "ref": "TP24",
+  "alias": "TP_ONOFF",
   "x": 160.945,
   "y": 54.945,
   "rot": 0,
   "side": "bottom"
  },
  {
+  "ref": "TP25",
+  "alias": "TP_BOOT_MODE0",
+  "x": 153.445,
+  "y": 59.195,
+  "rot": 0,
+  "side": "bottom"
+ },
+ {
   "ref": "TP26",
   "alias": "TP_BOOT_MODE1",
-  "x": 156.695,
-  "y": 57.695,
+  "x": 161.195,
+  "y": 57.195,
   "rot": 0,
   "side": "bottom"
  },
@@ -3874,8 +4154,8 @@
  {
   "ref": "TP29",
   "alias": "TP_PG_3V3",
-  "x": 130.695,
-  "y": 34.195,
+  "x": 123.945,
+  "y": 40.195,
   "rot": 0,
   "side": "bottom"
  },
@@ -3890,31 +4170,31 @@
  {
   "ref": "TP31",
   "alias": "TP_JTAG_TCK",
-  "x": 126.195,
-  "y": 38.195,
+  "x": 128.445,
+  "y": 27.445,
   "rot": 0,
   "side": "bottom"
  },
  {
   "ref": "TP32",
   "alias": "TP_LPUART1_TXD",
-  "x": 168.195,
-  "y": 48.445,
+  "x": 169.195,
+  "y": 55.445,
   "rot": 0,
   "side": "bottom"
  },
  {
   "ref": "TP33",
   "alias": "TP_LPUART1_RXD",
-  "x": 161.195,
-  "y": 57.195,
+  "x": 165.695,
+  "y": 57.695,
   "rot": 0,
   "side": "bottom"
  },
  {
   "ref": "TP34",
   "alias": "TP_CAN1_H",
-  "x": 106.945,
+  "x": 112.695,
   "y": 8.945,
   "rot": 0,
   "side": "bottom"
@@ -3922,7 +4202,7 @@
  {
   "ref": "TP35",
   "alias": "TP_CAN1_L",
-  "x": 109.195,
+  "x": 110.445,
   "y": 7.695,
   "rot": 0,
   "side": "bottom"
@@ -3946,16 +4226,16 @@
  {
   "ref": "TP38",
   "alias": "TP_GND",
-  "x": 166.445,
-  "y": 20.945,
+  "x": 159.945,
+  "y": 17.445,
   "rot": 0,
   "side": "bottom"
  },
  {
   "ref": "TP39",
   "alias": "TP_GND_PE",
-  "x": 159.945,
-  "y": 17.445,
+  "x": 168.695,
+  "y": 23.195,
   "rot": 0,
   "side": "bottom"
  },

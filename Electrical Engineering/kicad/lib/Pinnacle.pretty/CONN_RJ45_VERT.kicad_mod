@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "ea6c6e3d-b36b-4743-a23d-af66a586a5d0")
+		(uuid "1ab42099-184c-4dc1-b7e5-6dee51ec69dc")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_RJ45_VERT"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "283d90e2-cc0e-40d8-ae6d-aad4e1c90a87")
+		(uuid "bc2d5ea5-5c39-4200-ae84-099a1339deef")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "32c6cc85-954d-4254-a8c6-e30e623f654d")
+		(uuid "dc40b59e-e13e-44cd-b216-4eae4d0b6636")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1bcab0dd-3103-4bfe-9e98-666b57a2fb91")
+		(uuid "75e167fc-e3cd-4cef-b3c8-5d294a626701")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -182,7 +182,7 @@
 		(uuid "82d0dbb3-5e03-4f18-ba7b-509ed8e5c899")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_RJ45_VERT.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_RJ45_VERT.step"
 		(offset
 			(xyz 0 0 0)
 		)

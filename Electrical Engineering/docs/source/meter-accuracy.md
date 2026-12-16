@@ -1,2 +1,0 @@
-# Pinnacle rev-A Metering Accuracy Statement
-ADE9000 3-phase metering AFE with 0.1% 25 ppm 200k x5 + 1k voltage dividers (1000:1) and 4x10.0 ohm 0.1% 10 ppm parallel CT burdens (2.5 ohm, CT secondary <=50 mA, <=0.125 V rms) per channel. TVS SMBJ6.0CA across burdens, RC 1k/22nF anti-alias. Target class 1 indicative (class 2 if accuracy budget requires); BILLING REQUIRES A CERTIFIED EXTERNAL MID METER ON RS-485. Calibrate gain/phase per phase at end of line. Mains barrier ISOW7841/ISO7741 + 2.0 mm slot + 8.0 mm creepage; hi-pot 3.0 kV AC.

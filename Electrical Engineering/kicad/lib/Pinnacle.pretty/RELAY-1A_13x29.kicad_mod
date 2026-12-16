@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "7c0b64e2-e8a7-4205-8654-f21f2938bc88")
+		(uuid "430f43bb-fdef-4ab5-9d2c-d5451eebd560")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "RELAY-1A_13x29"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "d173b787-009e-4fd0-ae89-b0ca29597eb5")
+		(uuid "aae18762-df86-409d-9973-65c2fca728d1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "18e3d131-9ce5-4ba5-83e6-075aa2dd59da")
+		(uuid "b16293de-f732-4328-ae29-b68720bf9449")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b62cf439-6671-4e7e-99ea-6658aaf9f554")
+		(uuid "c9f84a43-feec-46e4-8915-7b85c2b397e6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -102,7 +102,7 @@
 		(uuid "ad7647a7-20c1-4711-a86f-2fde21e051aa")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/RELAY-1A_13x29.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/RELAY-1A_13x29.step"
 		(offset
 			(xyz 0 0 0)
 		)

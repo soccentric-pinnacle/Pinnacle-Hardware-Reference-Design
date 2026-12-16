@@ -1,2 +1,0 @@
-# Pinnacle rev-A Display Harness (J_LVDS)
-J_LVDS: I-PEX 20455-040E-12R CABLINE-VS 40-pin locking header. Pinout: 1-2 LVDS D0 +/-; 4-5 D1 +/-; 7-8 D2 +/-; 10-11 D3 +/-; 13-14 CLK +/-; GND between pairs; 17-18 USB touch D+/D-; 20 +5V_TOUCH (0.5 A switched); 22-23 I2C3 SCL/SDA; 24 BL_EN; 25 DISP_EN; remaining GND. 100 ohm differential impedance, length matched per pair; ESD D_LVDS1-3; harness drawing is part of the release package. J_DSI 30-pin FPC and J_CAM 22-pin FPC pinouts are documented in hardware/pinouts.py and schematic sheet 8.8.

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "cab83f96-aed9-4944-b30e-b651bac090ee")
+		(uuid "f9b7ae9f-1440-4f5f-8530-29147a8338a8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "QFN-24_4x4"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "59c4918b-187f-41c9-bd31-5ab95ecd96bc")
+		(uuid "a96636d8-964c-4b56-a3f6-7afc4c1e019a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "44951709-ed51-4e33-bae0-4466469857ee")
+		(uuid "8af6befe-1d0d-47c2-9ed5-b9cb047a1a3d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "46f41865-747b-43cf-8bfb-f3da9d38f018")
+		(uuid "6abbfc2b-18af-4574-80a7-c3ad63c7ffbd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -238,7 +238,7 @@
 		(uuid "b38f51d8-a9df-4740-a06e-d92464131f8e")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/QFN-24_4x4.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/QFN-24_4x4.step"
 		(offset
 			(xyz 0 0 0)
 		)

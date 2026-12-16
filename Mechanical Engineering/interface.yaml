@@ -128,7 +128,7 @@ internal_parts:   # size = [X, Y] body incl. pads; height above its board face (
   - {ref: U_ADE,   desc: "ADE9000 3-phase metering AFE (AGND = N)", mpn: "ADI ADE9000ACPZ", x: 74.0, y: 36.0, size: [6.0, 6.0], height: 0.9, side: top, zone: mains}
   - {ref: Y_ADE,   desc: "24.576 MHz crystal for the ADE9000", mpn: "per ADE9000 DS ⚠", x: 74.0, y: 29.0, size: [3.2, 2.5], height: 0.8, side: top, zone: mains}
   # bridge parts (straddle the reinforced band)
-  - {ref: U_ISOM1, desc: "ISOW7841 reinforced quad isolator + isolated power (SPI to ADE9000), straddles x = 84", mpn: "TI ISOW7841DWER ⚠", x: 84.0, y: 22.5, size: [11.5, 10.5], height: 2.65, side: top}
+  - {ref: U_ISOM1, desc: "ISOW7841 reinforced quad isolator + isolated power (SPI to ADE9000), straddles x = 84", mpn: "TI ISOW7841DWER ⚠", x: 84.0, y: 22.2, size: [11.5, 10.5], height: 2.65, side: top}
   - {ref: U_ISOM2, desc: "ISO7741 reinforced 4-ch isolator: IRQ0, DREADY, CF1 mains -> SELV; ADE_RESET SELV -> mains; straddles x = 84", mpn: "TI ISO7741DWR ⚠", x: 84.0, y: 33.5, size: [11.5, 10.5], height: 2.65, side: top}
   - {ref: K1, desc: "Contactor-1 relay, reinforced coil-contact; contact pins y < 40 (mains), coil pins y > 48 (SELV), straddles y = 44", mpn: "Omron G2RL-1A-E DC12 ⚠ (reinforced rating evidence at phase 2)", x: 10.0, y: 44.0, size: [13.0, 29.0], height: 15.7, side: top}
   - {ref: K2, desc: "Contactor-2 relay, same", mpn: "Omron G2RL-1A-E DC12 ⚠", x: 30.0, y: 44.0, size: [13.0, 29.0], height: 15.7, side: top}
@@ -136,7 +136,7 @@ internal_parts:   # size = [X, Y] body incl. pads; height above its board face (
   - {ref: U_CP,    desc: "CP output buffer OPA2991 (±15 V) behind the ADG1419 level switch", mpn: "TI OPA2991IDR", x: 8.0, y: 64.0, size: [5.0, 6.0], height: 1.75, side: top}
   - {ref: U_PM15,  desc: "±15 V isolated 1 W module feeding the ±12.00 V CP references", mpn: "Murata MEJ1D0515SC ⚠", x: 14.0, y: 73.5, size: [19.5, 6.0], height: 10.2, side: top}
   - {ref: T_PLC,   desc: "Green PHY CP coupling transformer (FULL)", mpn: "per IS32CG5317 ISO 15118-3 reference ⚠", x: 29.0, y: 63.5, size: [8.0, 8.0], height: 6.0, side: top, variant: FULL}
-  - {ref: U_PLC,   desc: "HomePlug Green PHY (FULL)", mpn: "Lumissil IS32CG5317 ⚠", x: 38.8, y: 72.0, size: [10.0, 10.0], height: 0.9, side: top, variant: FULL}
+  - {ref: U_PLC,   desc: "HomePlug Green PHY (FULL)", mpn: "Lumissil IS32CG5317 ⚠", x: 38.4, y: 72.0, size: [10.0, 10.0], height: 0.9, side: top, variant: FULL}
   - {ref: U_LOCK,  desc: "Lock H-bridge on +12V_ACT, ILIM 2.5 A", mpn: "TI DRV8871DDAR", x: 30.0, y: 84.0, size: [5.0, 6.0], height: 1.7, side: top}
   - {ref: U_PT1,   desc: "PT1000 interface 1", mpn: "ADI MAX31865ATP+", x: 50.0, y: 84.0, size: [5.0, 5.0], height: 0.8, side: top}
   - {ref: U_PT2,   desc: "PT1000 interface 2", mpn: "ADI MAX31865ATP+", x: 57.0, y: 84.0, size: [5.0, 5.0], height: 0.8, side: top}
@@ -173,7 +173,7 @@ internal_parts:   # size = [X, Y] body incl. pads; height above its board face (
   - {ref: U_WIFI,  desc: "Murata 2EL (IW612) Wi-Fi 6 / BT (FULL)", mpn: "Murata LBES5PL2EL ⚠", x: 193.0, y: 30.0, size: [10.0, 8.0], height: 1.4, side: top, variant: FULL}
   - {ref: J_ANT_WIFI, desc: "U.FL for the Wi-Fi/BT bulkhead cable (FULL)", mpn: "Hirose U.FL-R-SMT-1 ⚠", x: 184.0, y: 30.0, size: [3.0, 3.0], height: 1.25, side: top, variant: FULL}
   # isolated comms (field side toward y = 0)
-  - {ref: U_CAN1,  desc: "ISOW1044 isolated CAN FD + iso power, straddles y = 20", mpn: "TI ISOW1044DFMR ⚠", x: 107.0, y: 20.0, size: [10.5, 11.5], height: 2.65, side: top}
+  - {ref: U_CAN1,  desc: "ISOW1044 isolated CAN FD + iso power, straddles y = 20", mpn: "TI ISOW1044DFMR ⚠", x: 106.7, y: 20.0, size: [10.5, 11.5], height: 2.65, side: top}
   - {ref: U_CAN2,  desc: "ISOW1044, straddles y = 20", mpn: "TI ISOW1044DFMR ⚠", x: 119.0, y: 20.0, size: [10.5, 11.5], height: 2.65, side: top}
   - {ref: U_485_1, desc: "ADM2587E isolated RS-485 + iso power, straddles y = 20", mpn: "ADI ADM2587EBRWZ", x: 132.0, y: 20.0, size: [12.8, 11.5], height: 2.65, side: top}
   - {ref: U_485_2, desc: "ADM2587E, straddles y = 20", mpn: "ADI ADM2587EBRWZ", x: 146.0, y: 20.0, size: [12.8, 11.5], height: 2.65, side: top}

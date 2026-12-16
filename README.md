@@ -1,8 +1,8 @@
-# Pinnacle-Hardware-Reference-Design (rev-A)
+# Pinnacle-Hardware-Reference-Design
 
-Generated output. Do not edit by hand; regenerate from the SoCcentric generator.
+Pinnacle rev-A: NXP i.MX 93 EV-charge controller and energy gateway with enclosure.
 
-- `Electrical Engineering/` KiCad project, fabrication files, BOM, assembly, reports, manufacturing zip
-- `Mechanical Engineering/` FreeCAD model, STEP/STL, drawings, labels, fit check, enclosure zip
+![Pinnacle PCB, 3D view](Electrical%20Engineering/images/Pinnacle-pcb.png)
 
-`interface.yaml` is the shared EE/ME contract; both copies are identical.
+- [Electrical Engineering](Electrical%20Engineering/)
+- [Mechanical Engineering](Mechanical%20Engineering/)

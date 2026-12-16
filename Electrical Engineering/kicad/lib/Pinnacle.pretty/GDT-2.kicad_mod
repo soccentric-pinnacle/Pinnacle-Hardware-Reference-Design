@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "edf2395c-f266-4263-b29e-d412952eccf1")
+		(uuid "8c63f5dd-50a1-4b3f-aad9-e4077e3dc931")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "GDT-2"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "93606d52-26ee-4e5b-9fac-0ba0f28b45f5")
+		(uuid "5f5ee35e-f9ae-48f0-a3f8-8a19e2e24511")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "69257886-6db0-484b-b623-ae8ca8642ba0")
+		(uuid "48daed60-4562-412d-9a4c-f60118348ba8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ce2e5552-c036-4dd7-83c7-9b85820e746d")
+		(uuid "3623d66f-d191-4964-89b5-a8207766251f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "0dce214c-98b7-4d8e-abb3-50bf2fe86e1b")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/GDT-2.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/GDT-2.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "34c39ec3-bf21-40cf-b0df-e5774d7c5cdc")
+		(uuid "7afc8bfc-e24c-43ae-b87f-19e4d1c78c3b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_USBA_VERT"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "62991e86-5256-48a0-875d-e2c321621ab0")
+		(uuid "326e57ea-4781-42bc-bec8-7cb5554f4e56")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fd97cd94-b17c-4c14-abfe-c9d9d80f24cf")
+		(uuid "af614910-3465-4165-b4aa-6cb522f48642")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "93e62474-4dbc-4a5a-910c-67e953a5f748")
+		(uuid "52a1d4bd-3db3-448c-b602-f7c14e584a33")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -118,7 +118,7 @@
 		(uuid "ec5a82ea-56e0-4c48-834c-69acbb51312d")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_USBA_VERT.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_USBA_VERT.step"
 		(offset
 			(xyz 0 0 0)
 		)

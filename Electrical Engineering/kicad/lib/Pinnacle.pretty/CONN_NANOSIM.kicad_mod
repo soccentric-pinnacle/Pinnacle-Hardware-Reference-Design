@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "c63ededd-4f91-4fb9-a956-ad7cbc168fdd")
+		(uuid "1bf64d3a-0a4f-4eaa-9489-4c4230ef2310")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_NANOSIM"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "1168ac86-5b8a-4a28-a57c-2ead3e918769")
+		(uuid "05fde5f6-1ca1-40c0-81a8-f6a9e2a0e960")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3da2d44a-7252-403e-be75-a2bdc4348e6c")
+		(uuid "b0332ee6-a11e-472a-a253-c5580c89cb7d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b5d8f674-1265-4491-ae5d-9d449623e98f")
+		(uuid "168c4ed2-5c47-46f5-9fef-0daba1eeca15")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -112,7 +112,7 @@
 		(uuid "53e8e583-b12e-4d87-b8f2-8f303196d78e")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_NANOSIM.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_NANOSIM.step"
 		(offset
 			(xyz 0 0 0)
 		)

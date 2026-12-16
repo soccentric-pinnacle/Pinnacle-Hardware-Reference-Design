@@ -1,2 +1,0 @@
-# Pinnacle rev-A RoHS / REACH Requirements
-All BOM items must be RoHS 3 (2015/863) compliant and REACH SVHC <0.1 % w/w. Request manufacturer declarations and IPC-1752A class D material declarations for all active parts, connectors, relays, crystals, LEDs and enclosure resins. Lead-free ENIG finish; no restricted phthalates; halogen-free laminate optional. Declarations retained in the CM release package.

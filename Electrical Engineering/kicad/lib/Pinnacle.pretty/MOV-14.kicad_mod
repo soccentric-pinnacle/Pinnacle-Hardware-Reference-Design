@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "146c2480-6f3b-401a-b233-4781cab0954a")
+		(uuid "e43e425d-a439-45cc-9c6e-f411b1a6ee25")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "MOV-14"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "48d87d7c-5af9-469d-bbab-2042125d2684")
+		(uuid "c1ec0814-48a8-434a-b923-74da7faf91f3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "09080036-a8ef-470a-affb-cb674302da37")
+		(uuid "a9344d2b-0b23-471f-969b-ba098f4ad271")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "49ea8ace-418e-4693-aa0f-4a49f880852b")
+		(uuid "95e771ea-113e-4d89-9ddf-a8aa2414442d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "ff30b5a4-e0d4-4724-b6ef-7f61e85cb246")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/MOV-14.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/MOV-14.step"
 		(offset
 			(xyz 0 0 0)
 		)

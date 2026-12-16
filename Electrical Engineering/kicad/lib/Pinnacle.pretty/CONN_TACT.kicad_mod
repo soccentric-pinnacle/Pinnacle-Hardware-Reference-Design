@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "95f61ccc-e83e-4f7b-8e0a-84c379b3ab86")
+		(uuid "0d7ff4fa-d002-4f5f-bbdc-293e066648df")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_TACT"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "6dc565f5-90b4-480f-aa11-c2d19aa86f01")
+		(uuid "903e0f64-cea8-4961-bc72-8852b668284c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "55f9dcd7-2c56-46cf-81ce-24e33e302fe7")
+		(uuid "48cd544a-53eb-4bf8-bcd2-075b43ca5e6f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "44dd76eb-e2d2-4e01-b6b1-63af49d65c4b")
+		(uuid "28d620a9-e376-47da-85f1-ab7d93efa65d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "634742d3-d43e-411b-bb29-dbf1477d8eb6")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_TACT.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_TACT.step"
 		(offset
 			(xyz 0 0 0)
 		)

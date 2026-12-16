@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "d09b6b42-09da-4953-ad5d-b1d6698bab8c")
+		(uuid "b48f2e3e-bf11-484d-b79e-260a633829b7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SOT-23-5"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "f25c8933-f7d9-4f20-890b-5b637dd004a3")
+		(uuid "e5a7bac2-64c6-4dc0-a278-73d67bafb86d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d62495ed-df7e-45ef-9655-fad26c780929")
+		(uuid "8d92e4ce-b4b3-4cdc-8b99-afc890184c95")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d2a166b2-9674-4ecc-b745-af4de6b45fde")
+		(uuid "94e6828a-4ce7-4083-956f-0e4cedf86ca1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -105,7 +105,7 @@
 		(uuid "a4619a79-0619-431f-8059-e72f758c6274")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/SOT-23-5.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/SOT-23-5.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "c74a4a84-de47-48ae-88fa-9fef01a09afc")
+		(uuid "4c7f05a0-3f3d-427f-b8c1-38c9ccfe63bd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "MountingHole_PE"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "03d1a53d-8d31-4e19-a2bb-941e958e1353")
+		(uuid "7f07b8c7-dcf5-49f3-b8b8-b714470a02e6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0d8a968c-6153-4672-b872-5c20e4a9afaf")
+		(uuid "9a8a1dd3-32a7-44cd-b695-7ec202c140a3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "708869c1-cf8b-4707-bdcc-bd82531f41e1")
+		(uuid "6f244183-721a-4423-a2f6-f6a2c74665a8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -78,7 +78,7 @@
 		(uuid "c2f3579d-450d-4cbe-a582-d36f1a190f90")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/MountingHole_PE.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/MountingHole_PE.step"
 		(offset
 			(xyz 0 0 0)
 		)

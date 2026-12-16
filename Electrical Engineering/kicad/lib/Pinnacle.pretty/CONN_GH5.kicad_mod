@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "7155b7fb-a307-4675-8c93-69a59790c249")
+		(uuid "2b1805b0-c617-4dd4-8e00-f388d21b72f9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_GH5"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "0e19a7ab-33e4-4f26-8c0a-fc405d99ed53")
+		(uuid "20971c6b-f07a-478a-92a3-7b64dcbf8379")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "acf296cf-af53-441d-b88b-efa37d9246f3")
+		(uuid "d3eb4e10-73b3-4e8e-9064-1fe74856c4c1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e2376c36-2672-4caf-a1f3-66ceb7959700")
+		(uuid "cec80d9f-8b09-4315-afed-62436bd77c34")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -105,7 +105,7 @@
 		(uuid "66452946-bf39-4a6e-8e5a-dc740d30c269")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_GH5.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_GH5.step"
 		(offset
 			(xyz 0 0 0)
 		)

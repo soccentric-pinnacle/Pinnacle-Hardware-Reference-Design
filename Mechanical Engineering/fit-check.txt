@@ -1,8 +1,8 @@
 Pinnacle rev-A enclosure - 11-point geometric fit check
-model: /work/build/enclosure/Pinnacle-enclosure.FCStd
-params: /work/enclosure/params.csv
-PCB STEP: /work/build/3d/Pinnacle.step
-PCB SHA256: fc28a66b6d7cd183f3f516755049050c51cc5bfc6168081cba474c5f24338de1
+model: /repo/platforms/pinnacle/build/.work/enclosure/Pinnacle-enclosure.FCStd
+params: /repo/platforms/pinnacle/enclosure/params.csv
+PCB STEP: /repo/platforms/pinnacle/build/.work/3d/Pinnacle.step
+PCB SHA256: 262f8674c2587b42655182fed3382c571c489848e57a60c1a8372f6a3895c640
 envelope: 210.0 x 106.0 x 37.0 mm (X x Y x Z)
 NOT VERIFIED connectors: 0
 
@@ -15,7 +15,7 @@ CHECK 6: PASS light pipes seated on LEDs +/-0.1 mm, tip flush with cover +/-0.2 
 CHECK 7: PASS tamper SW_TAMP closed with 1.0 mm preload home, open when cover lifted 1.0 mm -- switch top 14.60, finger 14.60, lifted 15.60
 CHECK 8: PASS SD/SIM insertion: latch travel 2.0 mm, recess 1.7 mm behind CardFlap -- SD slot 12.0 mm, SIM slot 9.8 mm, flap 38 mm
 CHECK 9: PASS outer width 210 +/-0.2 mm; DIN TS35 EN 60715; PE spring touches H1 pad and rail -- width 210.00 mm, H1 net GND_PE, TS35 EN 60715, rail centre at Y = 50
-CHECK 10: PASS fit checks use the real KiCad-exported PCB STEP (no placeholder) -- Pinnacle.step 1814180 bytes, 505 solids
+CHECK 10: PASS fit checks use the real KiCad-exported PCB STEP (no placeholder) -- Pinnacle.step 1837360 bytes, 540 solids
 CHECK 11: PASS every connector/opening verified in 3D, 0 NOT VERIFIED -- terminals 14, front 9, cards 2, LEDs 5, antennas 3; NOT VERIFIED: 0
 
 RESULT: 11/11 checks passed

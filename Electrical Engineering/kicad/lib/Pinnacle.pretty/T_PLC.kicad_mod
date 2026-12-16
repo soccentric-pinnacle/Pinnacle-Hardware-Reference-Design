@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "521cb4c4-325c-4dfe-9b19-822d78a8847c")
+		(uuid "d22ec4c3-420c-41de-aa4c-5847bb4f8c1e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "T_PLC"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "794315db-06dc-409d-8bb9-9ef5326e7216")
+		(uuid "26321791-b9d7-4aa7-aca7-a38ce278d098")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "178a5d50-da85-4cde-8d1e-0d66100fa970")
+		(uuid "77815515-3430-4b17-9118-f628012a9bfc")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "986cb250-5df9-474a-a054-d5921544621a")
+		(uuid "6d7771c4-52b2-4340-8719-82f5336be47b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -98,7 +98,7 @@
 		(uuid "bd0e2f8f-6144-40da-b8ea-af6f414d0535")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/T_PLC.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/T_PLC.step"
 		(offset
 			(xyz 0 0 0)
 		)

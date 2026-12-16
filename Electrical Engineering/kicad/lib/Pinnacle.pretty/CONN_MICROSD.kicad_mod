@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "57ee593c-0095-433d-b050-3efd6fd67eb2")
+		(uuid "4f021f4e-a811-4c6e-be4e-a6348ac6da26")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_MICROSD"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "2bda7086-e8ca-4c39-aa52-bbac04febc2a")
+		(uuid "c8df7818-0e67-49bc-89f0-84e5041f6992")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d2a6f96e-6b65-4f2a-8295-bbfdf5e5aed7")
+		(uuid "aa346687-2727-4707-ad66-7bdb60d8f1d6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "39011298-cae3-40c8-9577-88733d03ec9a")
+		(uuid "e510a5dd-25bd-4de3-b844-73a864751bca")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -133,7 +133,7 @@
 		(uuid "d06e4b4c-dcdf-4f8c-92e4-198f79de38c0")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_MICROSD.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_MICROSD.step"
 		(offset
 			(xyz 0 0 0)
 		)

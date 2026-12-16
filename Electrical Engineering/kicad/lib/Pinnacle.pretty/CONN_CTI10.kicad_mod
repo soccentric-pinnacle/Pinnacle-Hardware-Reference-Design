@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "a9a2dd68-5df9-45f8-a87a-34496e61ab69")
+		(uuid "f212075d-93e0-43ee-994b-6d2446d1a7e4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_CTI10"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "8704aead-b2cd-42d0-82cf-5d7bcb47e061")
+		(uuid "fec0a792-8089-4488-a08f-a428a2640477")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e29e2283-69ec-432a-9c27-ef5849c21707")
+		(uuid "b6d128f3-ced6-4a59-9b70-8f0fa69ffbfb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a623eccc-f7d4-4cf9-b961-a52b1a276306")
+		(uuid "8841a492-1a23-4956-9976-bcefeadeab7b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -140,7 +140,7 @@
 		(uuid "433e1d28-587b-4956-8e96-97ffd7c5817b")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_CTI10.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_CTI10.step"
 		(offset
 			(xyz 0 0 0)
 		)

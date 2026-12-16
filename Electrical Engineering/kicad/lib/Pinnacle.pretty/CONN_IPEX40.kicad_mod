@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "572f533f-9fb6-4011-9dfd-b5b6d58904e8")
+		(uuid "35474d5b-7753-479e-9308-d4cfe9bf7ba6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_IPEX40"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "66250545-7d51-42b0-b145-8a4bf72db647")
+		(uuid "ebf86169-414c-42e6-9798-0b51fc238105")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "519f715d-165e-46d0-8b7e-2e166f7e0468")
+		(uuid "cbb8b1fe-4131-4976-bae4-44e6431b2f23")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c67167fa-0a0d-462b-ae8e-0ef456665bb1")
+		(uuid "b460e804-e6eb-4da0-bf6d-51f40bd2d298")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -350,7 +350,7 @@
 		(uuid "8a27c841-8d9f-4482-b4f3-73f8fd1f8ebb")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_IPEX40.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_IPEX40.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "8a48eedf-9cb8-459b-95d1-aaffca1d408e")
+		(uuid "f1a1eb8a-4550-4c6b-89dc-46acaf75f190")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "MSOP-8_5x6"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "c8704f62-f646-4154-8325-6107f8e71566")
+		(uuid "8f957060-599f-4c54-a875-44f46315e133")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1785223a-2e77-439f-b46e-4c5358a9b659")
+		(uuid "33a4a6ed-6777-4b95-9fef-38b3f81c3d46")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0fa04e0b-b73b-455b-aa80-c5626adea765")
+		(uuid "86c90377-3455-46a9-92ea-4adb1b45c89a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -126,7 +126,7 @@
 		(uuid "4955a9e2-4d39-491f-b5e9-5a899cdb84ed")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/MSOP-8_5x6.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/MSOP-8_5x6.step"
 		(offset
 			(xyz 0 0 0)
 		)

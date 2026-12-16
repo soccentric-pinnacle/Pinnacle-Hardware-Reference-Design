@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "042fa37b-f607-49be-bda6-6e8c4db80f66")
+		(uuid "605b27ba-730c-484e-8a28-a6a37c74bc34")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "MEMS_MIC"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "f2792b6f-e705-4ce8-ba7d-ba571af81b0a")
+		(uuid "e9dac416-cc2b-446e-8cc7-5ae1167674f0")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b41990e3-8e51-4c70-a08a-3031365d9a0e")
+		(uuid "e3d21a68-d4a0-452d-8805-18730ef09625")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3257ef07-112d-4485-9e3b-55ecd6e6f5e5")
+		(uuid "ac22dbb1-904e-4213-aae7-8fdd956db641")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -98,7 +98,7 @@
 		(uuid "42d37b22-4c10-42f7-a855-edd5bbec125e")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/MEMS_MIC.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/MEMS_MIC.step"
 		(offset
 			(xyz 0 0 0)
 		)

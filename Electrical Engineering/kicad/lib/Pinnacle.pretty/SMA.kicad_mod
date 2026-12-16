@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "bd10a1e1-ae1f-43d6-afea-22271a9a7965")
+		(uuid "8ff2dfb6-b3a8-483f-86aa-f9426ab97a5d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SMA"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "071fd2fc-ce0a-4978-8f40-f9a0d3c5ce6c")
+		(uuid "dea4aab9-a063-4dc1-a7c1-75ec167bab4f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "59819ea2-5a5e-44cc-ac1b-c3fa876e2593")
+		(uuid "217b8f40-476c-4fec-ac26-a26bf373634e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "797c9769-8721-424f-99af-42a25d41ca45")
+		(uuid "04ccbaaf-9afb-4d91-98da-6f1e16472360")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "42dcaaa6-23f8-4664-a410-2731c7cf8463")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/SMA.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/SMA.step"
 		(offset
 			(xyz 0 0 0)
 		)

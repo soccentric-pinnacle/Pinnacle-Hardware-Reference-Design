@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "3e39dcd7-3d53-45a8-8053-ccf06a490471")
+		(uuid "f7eac12d-0b1d-4d88-91f4-0ac132943903")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_OFFBOARD"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "4e370b18-6c4f-4231-bf95-c25de00a0d20")
+		(uuid "c3fbf404-5d9a-471c-9e41-b6a58b1351ae")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b6f45c61-2641-49e9-bccb-8cb3e16511ae")
+		(uuid "f26abcf0-8656-473e-b422-21e301fc2cef")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b3c86c88-804f-4988-a91d-1ef5b8e656c5")
+		(uuid "01eaa6c1-1e9f-4a4b-bf5b-0b35ef57000a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -66,7 +66,7 @@
 		(uuid "7776d4b8-791f-4ef9-ad9b-16209f78ce54")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Pinnacle.3dshapes/CONN_OFFBOARD.step"
+	(model "/repo/platforms/pinnacle/build/.work/kicad/lib/Pinnacle.3dshapes/CONN_OFFBOARD.step"
 		(offset
 			(xyz 0 0 0)
 		)
